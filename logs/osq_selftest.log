@@ -1,0 +1,8 @@
+DONE o1_s0_pattern_refresh ready_s 2.0088577270507812 events 3
+DONE o1_s0_pattern ready_s 3.014711856842041 events 6
+DONE o1_s0_autofim ready_s 5.051170110702515 events 33
+DONE o1_s0_autofim_refresh ready_s 3.0238847732543945 events 27
+DONE o1_s0_recursive ready_s 3.014359712600708 events 66
+DONE o3_s0_autofim ready_s 3.0191445350646973 events 1424
+DONE o3_s0_autofim_refresh ready_s 2.018903970718384 events 1462
+exit=0

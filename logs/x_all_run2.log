@@ -1,0 +1,104 @@
+﻿=== X_ALL start 12/17/2026 11:40:19 AM
+[11:40:25] prep user ...
+bases writable by mallory : /lab/parent /lab/wild /lab/xplist /lab/auto /lab/x3
+user ready
+[11:40:30] prep user exit=0
+[11:40:30] mgr bridge rules ...
+2
+rules OK (not yet loaded)
+active
+[11:40:49] mgr bridge rules exit=0
+[11:40:49] static F=43200 ...
+ApplyResult(changed=True, restarted=True, rolled_back=False, old_hash='269ac3712a920e0c7d1197f05fa1fd1227afc230f88f18cebd02a17fc8e6d9a9', new_hash='fda36534de42efbf18ab95ee4b8d104a27eeadc127b05a815516b20547d3c75c', message='committed')
+[11:41:17] static F=43200 exit=0
+[11:41:17] A1 recursive ...
+a1 recursive: done
+[11:47:19] A1 recursive exit=0
+[11:47:19] A1 wildcard ...
+a1 wildcard: done
+[11:53:20] A1 wildcard exit=0
+[11:53:20] A1 explicit list ...
+a1 explicit: done
+[12:03:10] A1 explicit list exit=0
+[12:03:10] AutoFIM up ...
+active
+{"ev": "covered", "path": "/lab/auto/m8_015/config", "seen": 1797530590.5240889, "ts": 1797530597.840757, "via": "reconfig", "t": 1797530597.844968}
+{"ev": "covered", "path": "/lab/auto/m8_011/config", "seen": 1797530590.5240889, "ts": 1797530597.840757, "via": "reconfig", "t": 1797530597.844982}
+[12:03:22] AutoFIM up exit=0
+[12:03:22] A1 autofim+bridge ...
+a1 autofim: done
+[12:09:18] A1 autofim+bridge exit=0
+[12:09:18] A2 restart window ...
+a2: done
+[12:21:06] A2 restart window exit=0
+[12:21:06] collect agent ...
+[12:21:36] collect agent exit=0
+[12:21:36] collect manager ...
+[12:21:36] collect manager exit=0
+X2 DONE
+=== X2 finished 12/17/2026 12:21:36 PM; starting X3
+[12:21:42] prep
+bases writable by mallory : /lab/parent /lab/wild /lab/xplist /lab/auto /lab/x3
+user ready
+[12:21:48] x3 run ...
+x3: done
+[12:40:09] x3 exit=0
+X3 DONE
+=== X3 finished 12/17/2026 12:40:39 PM; starting X4
+[12:40:54] install
+== tetragon
+tetragon-v1.8.0-amd64.tar.gz: OK
+powershell : wsl : Created symlink /etc/systemd/system/multi-user.target.wants/tetragon.service → 
+At line:1 char:587
++ ... tch {} } }; powershell -NoProfile -ExecutionPolicy Bypass -File "C:\U ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (wsl : Created s...agon.service → :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+/lib/systemd/system/tetragon.service.
+At C:\Users\HP\Documents\AutoFIM-Research\AutoFIM\experiments\crosstool\run_x4.ps1:16 char:3
++   wsl -d $n -u root -- bash -c "tr -d '\r' < $d/x4_install.sh > /root ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Created symlink...tragon.service.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+== versions
+auditd 1:3.0.7-1ubuntu0.1
+osquery 5.24.1 sha256=c6a37aec1156712cce0fafeb01a3697a2b73a1863a2b39fc3473b07600aea68d
+auditbeat 9.5.7 sha512=119e8a0e8087767841e65cecbeebf082bdae00fa1c52097213ee1866740580706fa552813927b34c0c5f260469b680829d5cc38c4175aa9faab45479f3510061
+tetragon v1.8.0 sha256=e88691c5f05a2a61aba58974a080603050b924c7f13ecc06f3d05172feb05f59
+[12:41:19] preflight
+kernel: 6.18.58.1-microsoft-standard-WSL2
+btf: yes
+audit: NO (auditd arm will be skipped)
+inotify max_user_watches: 524288
+osqueryd   /usr/bin/osqueryd
+auditbeat  /usr/bin/auditbeat
+tetragon   /usr/local/bin/tetragon
+auditctl   /usr/sbin/auditctl
+wazuh-agent: inactive
+[12:41:19] self-test (mock arm)
+DONE mock 0 events 507
+[12:46:42] main (3 trials, randomized arm order)
+DONE auditbeat 0 events 645
+DONE osquery 0 events 444
+DONE osquery_refresh 0 events 447
+DONE tetragon 0 events 526
+SKIP auditd kernel audit unavailable: Error sending status request (Operation not permitted)
+DONE auditbeat 1 events 652
+DONE osquery 1 events 440
+DONE tetragon 1 events 518
+DONE osquery_refresh 1 events 448
+SKIP auditd kernel audit unavailable: Error sending status request (Operation not permitted)
+DONE osquery_refresh 2 events 445
+DONE auditbeat 2 events 640
+DONE osquery 2 events 442
+DONE tetragon 2 events 519
+SKIP auditd kernel audit unavailable: Error sending status request (Operation not permitted)
+basename: missing operand
+Try 'basename --help' for more information.
+basename: missing operand
+Try 'basename --help' for more information.
+copied
+[13:52:32] X4 DONE
+=== X_ALL done 12/17/2026 1:52:32 PM (x4 exit=0)

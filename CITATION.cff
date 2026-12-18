@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "AutoFIM: scope synthesis and coverage-gap bridging for real-time file integrity monitoring (code and data)"
+version: 1.0.0
+doi: 10.5281/zenodo.25363817
+license: MIT
+repository-code: "https://github.com/mustakimpias/autofim"
+authors:
+  - family-names: "Pias"
+    given-names: "Md Mustakim Musully"
+    affiliation: "CYSECDIGITAL Lab, THM University of Applied Sciences, Friedberg, Germany"
+  - family-names: "Al Mahmud"
+    given-names: "Tarek Hasan"
+    affiliation: "Department of Information and Communication Engineering, Islamic University, Kushtia, Bangladesh"
+  - family-names: "Islam"
+    given-names: "Md Zahidul"
+    affiliation: "Department of Information and Communication Engineering, Islamic University, Kushtia, Bangladesh"
+  - family-names: "Khondoker"
+    given-names: "Rahamatullah"
+    affiliation: "CYSECDIGITAL Lab, THM University of Applied Sciences, Friedberg, Germany"
+keywords:
+  - "file integrity monitoring"
+  - "host-based intrusion detection"
+  - "Wazuh"
+  - "osquery"
+  - "monitoring coverage"
+  - "configuration synthesis"

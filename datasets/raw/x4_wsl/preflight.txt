@@ -1,0 +1,9 @@
+kernel: 6.18.58.1-microsoft-standard-WSL2
+btf: yes
+audit: NO (auditd arm will be skipped)
+inotify max_user_watches: 524288
+osqueryd   /usr/bin/osqueryd
+auditbeat  /usr/bin/auditbeat
+tetragon   /usr/local/bin/tetragon
+auditctl   /usr/sbin/auditctl
+wazuh-agent: inactive

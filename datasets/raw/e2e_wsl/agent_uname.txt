@@ -1,0 +1,5 @@
+Linux autofim-agent 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+12
+               total        used        free      shared  buff/cache   available
+Mem:           15646         965       13705           4         975       14462
+Swap:           4096           0        4096

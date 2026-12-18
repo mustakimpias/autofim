@@ -1,0 +1,5 @@
+Configuration,Planted,Syscheck (554),Bridge (100500),Reported,Silent
+Recursive parent,30,30/30,0/30,30/30,0/30
+Wildcard (default $F$),30,0/30,0/30,0/30,30/30
+Maintained explicit list (restart),30,0/30,0/30,0/30,30/30
+AutoFIM + bridge,30,0/30,30/30,30/30,0/30

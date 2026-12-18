@@ -1,0 +1,263 @@
+[
+ {
+  "arm": "auditbeat",
+  "trial": 0,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/auditbeat_t0",
+  "start": 1797533202.605764,
+  "ready": 1797533220.7619038,
+  "ready_s": 18.156139850616455,
+  "windows": [
+   [
+    1797533452.1160738,
+    1797533463.2888544
+   ],
+   [
+    1797533487.1735427,
+    1797533502.3645885
+   ]
+  ],
+  "events_total": 645
+ },
+ {
+  "arm": "osquery",
+  "trial": 0,
+  "pattern_kind": "exact",
+  "base": "/lab/x4/osquery_t0",
+  "start": 1797533542.267944,
+  "ready": 1797533545.305335,
+  "ready_s": 3.037390947341919,
+  "windows": [
+   [
+    1797533776.69457,
+    1797533779.1309085
+   ],
+   [
+    1797533810.4161608,
+    1797533813.0567818
+   ]
+  ],
+  "events_total": 444
+ },
+ {
+  "arm": "osquery_refresh",
+  "trial": 0,
+  "pattern_kind": "exact",
+  "base": "/lab/x4/osquery_refresh_t0",
+  "start": 1797533867.863763,
+  "ready": 1797533869.874845,
+  "ready_s": 2.0110819339752197,
+  "windows": [
+   [
+    1797534101.2986429,
+    1797534105.7630105
+   ],
+   [
+    1797534136.3188214,
+    1797534138.9599793
+   ]
+  ],
+  "events_total": 447
+ },
+ {
+  "arm": "tetragon",
+  "trial": 0,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/tetragon_t0",
+  "start": 1797534192.6306584,
+  "ready": 1797534196.649848,
+  "ready_s": 4.0191895961761475,
+  "windows": [
+   [
+    1797534428.0532777,
+    1797534432.5579503
+   ],
+   [
+    1797534463.0411656,
+    1797534467.4963965
+   ]
+  ],
+  "events_total": 526
+ },
+ {
+  "arm": "auditd",
+  "trial": 0,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/auditd_t0",
+  "skipped": "kernel audit unavailable: Error sending status request (Operation not permitted)"
+ },
+ {
+  "arm": "auditbeat",
+  "trial": 1,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/auditbeat_t1",
+  "start": 1797534518.6367753,
+  "ready": 1797534534.7468917,
+  "ready_s": 16.110116481781006,
+  "windows": [
+   [
+    1797534766.1616995,
+    1797534779.2977927
+   ],
+   [
+    1797534801.1585314,
+    1797534819.4083154
+   ]
+  ],
+  "events_total": 652
+ },
+ {
+  "arm": "osquery",
+  "trial": 1,
+  "pattern_kind": "exact",
+  "base": "/lab/x4/osquery_t1",
+  "start": 1797534856.363706,
+  "ready": 1797534859.3864648,
+  "ready_s": 3.022758722305298,
+  "windows": [
+   [
+    1797535090.7890766,
+    1797535093.8218713
+   ],
+   [
+    1797535126.434607,
+    1797535129.8740811
+   ]
+  ],
+  "events_total": 440
+ },
+ {
+  "arm": "tetragon",
+  "trial": 1,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/tetragon_t1",
+  "start": 1797535182.361617,
+  "ready": 1797535186.3921034,
+  "ready_s": 4.030486345291138,
+  "windows": [
+   [
+    1797535418.4110513,
+    1797535422.9095309
+   ],
+   [
+    1797535453.4316165,
+    1797535457.9047399
+   ]
+  ],
+  "events_total": 518
+ },
+ {
+  "arm": "osquery_refresh",
+  "trial": 1,
+  "pattern_kind": "exact",
+  "base": "/lab/x4/osquery_refresh_t1",
+  "start": 1797535508.7452078,
+  "ready": 1797535511.7672858,
+  "ready_s": 3.022078037261963,
+  "windows": [
+   [
+    1797535743.171754,
+    1797535747.4255702
+   ],
+   [
+    1797535777.5624576,
+    1797535781.1886616
+   ]
+  ],
+  "events_total": 448
+ },
+ {
+  "arm": "auditd",
+  "trial": 1,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/auditd_t1",
+  "skipped": "kernel audit unavailable: Error sending status request (Operation not permitted)"
+ },
+ {
+  "arm": "osquery_refresh",
+  "trial": 2,
+  "pattern_kind": "exact",
+  "base": "/lab/x4/osquery_refresh_t2",
+  "start": 1797535834.182325,
+  "ready": 1797535837.2146523,
+  "ready_s": 3.03232741355896,
+  "windows": [
+   [
+    1797536068.6485162,
+    1797536071.4874048
+   ],
+   [
+    1797536103.6251786,
+    1797536107.0725129
+   ]
+  ],
+  "events_total": 445
+ },
+ {
+  "arm": "auditbeat",
+  "trial": 2,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/auditbeat_t2",
+  "start": 1797536159.761206,
+  "ready": 1797536172.874906,
+  "ready_s": 13.113700151443481,
+  "windows": [
+   [
+    1797536404.898009,
+    1797536420.0372853
+   ],
+   [
+    1797536439.495021,
+    1797536451.672021
+   ]
+  ],
+  "events_total": 640
+ },
+ {
+  "arm": "osquery",
+  "trial": 2,
+  "pattern_kind": "exact",
+  "base": "/lab/x4/osquery_t2",
+  "start": 1797536495.0017579,
+  "ready": 1797536497.027771,
+  "ready_s": 2.026013135910034,
+  "windows": [
+   [
+    1797536728.4554355,
+    1797536731.3142178
+   ],
+   [
+    1797536763.471608,
+    1797536766.9171288
+   ]
+  ],
+  "events_total": 442
+ },
+ {
+  "arm": "tetragon",
+  "trial": 2,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/tetragon_t2",
+  "start": 1797536819.9502807,
+  "ready": 1797536823.97387,
+  "ready_s": 4.023589372634888,
+  "windows": [
+   [
+    1797537056.0081577,
+    1797537060.5055428
+   ],
+   [
+    1797537091.0196123,
+    1797537095.5238605
+   ]
+  ],
+  "events_total": 519
+ },
+ {
+  "arm": "auditd",
+  "trial": 2,
+  "pattern_kind": "widened",
+  "base": "/lab/x4/auditd_t2",
+  "skipped": "kernel audit unavailable: Error sending status request (Operation not permitted)"
+ }
+]

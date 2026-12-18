@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Authorization change on an independent Hyper-V testbed (16 blocks $\times$ 8 policies, Latin-square order). After the approved set rotates (one project withdrawn, one admitted), each round creates, modifies and deletes one file in each required and each withdrawn location; rounds start 2, 20 and 75\,s after the decision. Required: attempts with an exact-action manager record; Withdrawn: records for the withdrawn project (lower is better). Recomputed from per-operation records.}
+\label{tab:s1}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Policy & Round 1 & Round 2 & Round 3 & Required & Withdrawn \\
+\midrule
+Fixed literal root & 96/144 & 96/144 & 80/144 & 272/432 & 0/144 \\
+Recursive parent & 144/144 & 144/144 & 144/144 & 432/432 & 144/144 \\
+Broad wildcard & 144/144 & 144/144 & 144/144 & 432/432 & 144/144 \\
+Stale wildcard & 96/144 & 96/144 & 96/144 & 288/432 & 128/144 \\
+Maintained list & 72/144 & 144/144 & 144/144 & 360/432 & 0/144 \\
+Updated wildcard & 60/144 & 144/144 & 144/144 & 348/432 & 0/144 \\
+Polling controller & 60/144 & 144/144 & 144/144 & 348/432 & 29/144 \\
+AutoFIM (hybrid) & 15/144 & 144/144 & 144/144 & 303/432 & 0/144 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

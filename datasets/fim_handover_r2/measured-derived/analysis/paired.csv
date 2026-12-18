@@ -1,0 +1,127 @@
+version,arm,endpoint,pair,delta,n
+4.14.1,journal,hit,1,15,78
+4.14.1,journal,hit,2,21,78
+4.14.1,journal,hit,3,21,78
+4.14.1,journal,hit,4,21,78
+4.14.1,journal,hit,5,21,78
+4.14.1,journal,hit,6,21,78
+4.14.1,journal,early,1,-6,78
+4.14.1,journal,early,2,0,78
+4.14.1,journal,early,3,0,78
+4.14.1,journal,early,4,0,78
+4.14.1,journal,early,5,6,78
+4.14.1,journal,early,6,0,78
+4.14.1,journal,withdrawn,1,0,39
+4.14.1,journal,withdrawn,2,0,39
+4.14.1,journal,withdrawn,3,0,39
+4.14.1,journal,withdrawn,4,0,39
+4.14.1,journal,withdrawn,5,0,39
+4.14.1,journal,withdrawn,6,0,39
+4.14.1,audit,hit,1,15,78
+4.14.1,audit,hit,2,21,78
+4.14.1,audit,hit,3,21,78
+4.14.1,audit,hit,4,21,78
+4.14.1,audit,hit,5,21,78
+4.14.1,audit,hit,6,21,78
+4.14.1,audit,early,1,-6,78
+4.14.1,audit,early,2,0,78
+4.14.1,audit,early,3,6,78
+4.14.1,audit,early,4,0,78
+4.14.1,audit,early,5,6,78
+4.14.1,audit,early,6,0,78
+4.14.1,audit,withdrawn,1,0,39
+4.14.1,audit,withdrawn,2,0,39
+4.14.1,audit,withdrawn,3,0,39
+4.14.1,audit,withdrawn,4,0,39
+4.14.1,audit,withdrawn,5,0,39
+4.14.1,audit,withdrawn,6,0,39
+4.14.11,journal,hit,1,21,78
+4.14.11,journal,hit,2,21,78
+4.14.11,journal,hit,3,21,78
+4.14.11,journal,hit,4,21,78
+4.14.11,journal,hit,5,21,78
+4.14.11,journal,hit,6,21,78
+4.14.11,journal,early,1,0,78
+4.14.11,journal,early,2,6,78
+4.14.11,journal,early,3,6,78
+4.14.11,journal,early,4,0,78
+4.14.11,journal,early,5,0,78
+4.14.11,journal,early,6,0,78
+4.14.11,journal,withdrawn,1,0,39
+4.14.11,journal,withdrawn,2,0,39
+4.14.11,journal,withdrawn,3,0,39
+4.14.11,journal,withdrawn,4,0,39
+4.14.11,journal,withdrawn,5,0,39
+4.14.11,journal,withdrawn,6,0,39
+4.14.11,audit,hit,1,21,78
+4.14.11,audit,hit,2,21,78
+4.14.11,audit,hit,3,21,78
+4.14.11,audit,hit,4,21,78
+4.14.11,audit,hit,5,21,78
+4.14.11,audit,hit,6,21,78
+4.14.11,audit,early,1,0,78
+4.14.11,audit,early,2,0,78
+4.14.11,audit,early,3,0,78
+4.14.11,audit,early,4,0,78
+4.14.11,audit,early,5,0,78
+4.14.11,audit,early,6,0,78
+4.14.11,audit,withdrawn,1,0,39
+4.14.11,audit,withdrawn,2,0,39
+4.14.11,audit,withdrawn,3,0,39
+4.14.11,audit,withdrawn,4,0,39
+4.14.11,audit,withdrawn,5,0,39
+4.14.11,audit,withdrawn,6,0,39
+later minus earlier,native,hit,1,-6,78
+later minus earlier,native,hit,2,0,78
+later minus earlier,native,hit,3,0,78
+later minus earlier,native,hit,4,0,78
+later minus earlier,native,hit,5,0,78
+later minus earlier,native,hit,6,0,78
+later minus earlier,native,early,1,-6,78
+later minus earlier,native,early,2,0,78
+later minus earlier,native,early,3,0,78
+later minus earlier,native,early,4,0,78
+later minus earlier,native,early,5,0,78
+later minus earlier,native,early,6,0,78
+later minus earlier,native,withdrawn,1,0,39
+later minus earlier,native,withdrawn,2,0,39
+later minus earlier,native,withdrawn,3,0,39
+later minus earlier,native,withdrawn,4,0,39
+later minus earlier,native,withdrawn,5,0,39
+later minus earlier,native,withdrawn,6,0,39
+later minus earlier,journal,hit,1,0,78
+later minus earlier,journal,hit,2,0,78
+later minus earlier,journal,hit,3,0,78
+later minus earlier,journal,hit,4,0,78
+later minus earlier,journal,hit,5,0,78
+later minus earlier,journal,hit,6,0,78
+later minus earlier,journal,early,1,0,78
+later minus earlier,journal,early,2,6,78
+later minus earlier,journal,early,3,6,78
+later minus earlier,journal,early,4,0,78
+later minus earlier,journal,early,5,-6,78
+later minus earlier,journal,early,6,0,78
+later minus earlier,journal,withdrawn,1,0,39
+later minus earlier,journal,withdrawn,2,0,39
+later minus earlier,journal,withdrawn,3,0,39
+later minus earlier,journal,withdrawn,4,0,39
+later minus earlier,journal,withdrawn,5,0,39
+later minus earlier,journal,withdrawn,6,0,39
+later minus earlier,audit,hit,1,0,78
+later minus earlier,audit,hit,2,0,78
+later minus earlier,audit,hit,3,0,78
+later minus earlier,audit,hit,4,0,78
+later minus earlier,audit,hit,5,0,78
+later minus earlier,audit,hit,6,0,78
+later minus earlier,audit,early,1,0,78
+later minus earlier,audit,early,2,0,78
+later minus earlier,audit,early,3,-6,78
+later minus earlier,audit,early,4,0,78
+later minus earlier,audit,early,5,-6,78
+later minus earlier,audit,early,6,0,78
+later minus earlier,audit,withdrawn,1,0,39
+later minus earlier,audit,withdrawn,2,0,39
+later minus earlier,audit,withdrawn,3,0,39
+later minus earlier,audit,withdrawn,4,0,39
+later minus earlier,audit,withdrawn,5,0,39
+later minus earlier,audit,withdrawn,6,0,39

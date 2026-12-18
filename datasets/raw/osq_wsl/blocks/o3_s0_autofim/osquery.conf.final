@@ -1,0 +1,33 @@
+{
+  "file_paths": {
+    "autofim": [
+      "/lab/osq/s0_o3_autofim/pre_0/config/%%",
+      "/lab/osq/s0_o3_autofim/pre_1/config/%%",
+      "/lab/osq/s0_o3_autofim/pre_2/config/%%",
+      "/lab/osq/s0_o3_autofim/pre_3/config/%%",
+      "/lab/osq/s0_o3_autofim/pre_4/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_00/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_01/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_02/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_03/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_04/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_05/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_06/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_07/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_08/config/%%",
+      "/lab/osq/s0_o3_autofim/trig_09/config/%%"
+    ],
+    "autofim_health": [
+      "/var/lib/autofim-osq/s0_o3_autofim/state/health/1e2cbb1f0958/%%"
+    ]
+  },
+  "options": {
+    "schedule_splay_percent": 0
+  },
+  "schedule": {
+    "autofim_fim": {
+      "interval": 2,
+      "query": "SELECT target_path, action, time FROM file_events;"
+    }
+  }
+}

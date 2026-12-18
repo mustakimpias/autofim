@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{End-to-end E1 on Wazuh 4.14.1 (WSL2 testbed): 20 new directories per configuration, probed with files at 0--330\,s after \texttt{mkdir}. RT-covered: directories from whose onset on every probe raised a Wazuh alert within 3\,s; Onset: time from \texttt{mkdir} to that point; 1st probe: file written 50\,ms after \texttt{mkdir}.}
+\label{tab:e2e_e1}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+Configuration & Dirs & RT-covered & Onset med. (s) & Onset max (s) & Probes det. & 1st probe det. \\
+\midrule
+Explicit list (sibling root) & 20 & 0/20 & -- & -- & 0/360 & 0/20 \\
+Recursive parent & 20 & 20/20 & 0.1 & 0.1 & 360/360 & 20/20 \\
+Wildcard, default $F$=43\,200\,s & 20 & 0/20 & -- & -- & 0/360 & 0/20 \\
+Wildcard, $F$=300\,s & 20 & 20/20 & 180.1 & 300.6 & 360/360 & 20/20 \\
+AutoFIM, run 1 & 20 & 20/20 & 30.1 & 90.1 & 190/360 & 0/20 \\
+AutoFIM, run 2 & 20 & 20/20 & 90.3 & 330.1 & 186/360 & 0/20 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

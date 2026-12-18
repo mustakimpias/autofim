@@ -1,0 +1,9 @@
+<!-- Add to the agent ossec.conf (outside the AutoFIM markers) so that
+     coverage-gap bridge records reach the manager.  only-future-events="no"
+     makes logcollector read lines appended while the agent was restarting.
+     VERIFY on your Wazuh version before relying on it. -->
+<localfile>
+  <log_format>json</log_format>
+  <location>/var/lib/autofim/bridge.json</location>
+  <only-future-events>no</only-future-events>
+</localfile>

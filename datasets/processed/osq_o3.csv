@@ -1,0 +1,9 @@
+arm,op,window,n,osq,bridge,either
+autofim,create,In,420,182,418,418
+autofim,create,Out,3006,3004,153,3004
+autofim,delete,In,207,92,207,207
+autofim,delete,Out,1506,1502,78,1502
+autofim_refresh,create,In,1018,1018,1018,1018
+autofim_refresh,create,Out,2401,2401,146,2401
+autofim_refresh,delete,In,506,506,506,506
+autofim_refresh,delete,Out,1203,1203,74,1203

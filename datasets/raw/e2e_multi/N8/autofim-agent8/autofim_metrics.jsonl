@@ -1,0 +1,60 @@
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.0005543231964111328, "t": 1797329719.1975205}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 0, "n_requested": 0, "dur": 11.668075323104858, "msg": "committed", "t": 1797329730.8670332}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.00010514259338378906, "t": 1797330030.9032083}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.0009696483612060547, "t": 1797330330.9102793}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.0003802776336669922, "t": 1797330630.9129908}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.002409696578979492, "t": 1797330930.9259264}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.0002543926239013672, "t": 1797331230.9376004}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.00010156631469726562, "t": 1797331530.9424968}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.005144596099853516, "t": 1797331830.9682145}
+{"ev": "seen", "path": "/lab/auto/m8_000/config", "ts": 1797331857.3388348, "t": 1797331857.3388522}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 1, "n_requested": 1, "dur": 7.393917083740234, "msg": "committed", "t": 1797331866.7444208}
+{"ev": "covered", "path": "/lab/auto/m8_000/config", "seen": 1797331857.3388348, "ts": 1797331866.7443938, "via": "reconfig", "t": 1797331866.7445922}
+{"ev": "seen", "path": "/lab/auto/m8_001/config", "ts": 1797331871.7290468, "t": 1797331871.7290747}
+{"ev": "seen", "path": "/lab/auto/m8_002/config", "ts": 1797331887.3404987, "t": 1797331887.3405206}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 3, "n_requested": 3, "dur": 7.3889524936676025, "msg": "committed", "t": 1797331904.1366746}
+{"ev": "covered", "path": "/lab/auto/m8_001/config", "seen": 1797331871.7290468, "ts": 1797331904.136638, "via": "reconfig", "t": 1797331904.136794}
+{"ev": "covered", "path": "/lab/auto/m8_002/config", "seen": 1797331887.3404987, "ts": 1797331904.136638, "via": "reconfig", "t": 1797331904.1368375}
+{"ev": "seen", "path": "/lab/auto/m8_003/config", "ts": 1797331904.1370995, "t": 1797331904.1371272}
+{"ev": "seen", "path": "/lab/auto/m8_004/config", "ts": 1797331917.3428276, "t": 1797331917.3428526}
+{"ev": "seen", "path": "/lab/auto/m8_005/config", "ts": 1797331932.3423052, "t": 1797331932.3423245}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 6, "n_requested": 6, "dur": 7.42926549911499, "msg": "committed", "t": 1797331941.5801165}
+{"ev": "covered", "path": "/lab/auto/m8_003/config", "seen": 1797331904.1370995, "ts": 1797331941.5800812, "via": "reconfig", "t": 1797331941.5802255}
+{"ev": "covered", "path": "/lab/auto/m8_004/config", "seen": 1797331917.3428276, "ts": 1797331941.5800812, "via": "reconfig", "t": 1797331941.5802588}
+{"ev": "covered", "path": "/lab/auto/m8_005/config", "seen": 1797331932.3423052, "ts": 1797331941.5800812, "via": "reconfig", "t": 1797331941.5802813}
+{"ev": "seen", "path": "/lab/auto/m8_006/config", "ts": 1797331947.342591, "t": 1797331947.3426123}
+{"ev": "seen", "path": "/lab/auto/m8_007/config", "ts": 1797331962.3400304, "t": 1797331962.3400507}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 8, "n_requested": 8, "dur": 7.47058892250061, "msg": "committed", "t": 1797331979.066372}
+{"ev": "covered", "path": "/lab/auto/m8_006/config", "seen": 1797331947.342591, "ts": 1797331979.0663357, "via": "reconfig", "t": 1797331979.066495}
+{"ev": "covered", "path": "/lab/auto/m8_007/config", "seen": 1797331962.3400304, "ts": 1797331979.0663357, "via": "reconfig", "t": 1797331979.0665278}
+{"ev": "seen", "path": "/lab/auto/m8_008/config", "ts": 1797331979.0667179, "t": 1797331979.0667338}
+{"ev": "seen", "path": "/lab/auto/m8_009/config", "ts": 1797331992.3422885, "t": 1797331992.3423228}
+{"ev": "seen", "path": "/lab/auto/m8_010/config", "ts": 1797332007.33917, "t": 1797332007.3391905}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 11, "n_requested": 11, "dur": 6.590303659439087, "msg": "committed", "t": 1797332015.6851597}
+{"ev": "covered", "path": "/lab/auto/m8_008/config", "seen": 1797331979.0667179, "ts": 1797332015.68511, "via": "reconfig", "t": 1797332015.6853924}
+{"ev": "covered", "path": "/lab/auto/m8_009/config", "seen": 1797331992.3422885, "ts": 1797332015.68511, "via": "reconfig", "t": 1797332015.6854649}
+{"ev": "covered", "path": "/lab/auto/m8_010/config", "seen": 1797332007.33917, "ts": 1797332015.68511, "via": "reconfig", "t": 1797332015.6855183}
+{"ev": "seen", "path": "/lab/auto/m8_011/config", "ts": 1797332022.3418956, "t": 1797332022.3419185}
+{"ev": "seen", "path": "/lab/auto/m8_012/config", "ts": 1797332037.3396766, "t": 1797332037.3396947}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 13, "n_requested": 13, "dur": 5.916907787322998, "msg": "committed", "t": 1797332051.6119366}
+{"ev": "covered", "path": "/lab/auto/m8_011/config", "seen": 1797332022.3418956, "ts": 1797332051.6118822, "via": "reconfig", "t": 1797332051.612141}
+{"ev": "covered", "path": "/lab/auto/m8_012/config", "seen": 1797332037.3396766, "ts": 1797332051.6118822, "via": "reconfig", "t": 1797332051.6121867}
+{"ev": "seen", "path": "/lab/auto/m8_013/config", "ts": 1797332051.7106278, "t": 1797332051.7106543}
+{"ev": "seen", "path": "/lab/auto/m8_014/config", "ts": 1797332067.3431242, "t": 1797332067.343152}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 15, "n_requested": 15, "dur": 7.546459674835205, "msg": "committed", "t": 1797332089.1900496}
+{"ev": "covered", "path": "/lab/auto/m8_013/config", "seen": 1797332051.7106278, "ts": 1797332089.1899817, "via": "reconfig", "t": 1797332089.1902127}
+{"ev": "covered", "path": "/lab/auto/m8_014/config", "seen": 1797332067.3431242, "ts": 1797332089.1899817, "via": "reconfig", "t": 1797332089.1902502}
+{"ev": "seen", "path": "/lab/auto/m8_015/config", "ts": 1797332089.1904793, "t": 1797332089.1904962}
+{"ev": "seen", "path": "/lab/auto/m8_016/config", "ts": 1797332097.3398006, "t": 1797332097.3398333}
+{"ev": "seen", "path": "/lab/auto/m8_017/config", "ts": 1797332111.7103658, "t": 1797332111.710385}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 18, "n_requested": 18, "dur": 6.471164703369141, "msg": "committed", "t": 1797332125.6803262}
+{"ev": "covered", "path": "/lab/auto/m8_015/config", "seen": 1797332089.1904793, "ts": 1797332125.6802475, "via": "reconfig", "t": 1797332125.6807098}
+{"ev": "covered", "path": "/lab/auto/m8_016/config", "seen": 1797332097.3398006, "ts": 1797332125.6802475, "via": "reconfig", "t": 1797332125.680824}
+{"ev": "covered", "path": "/lab/auto/m8_017/config", "seen": 1797332111.7103658, "ts": 1797332125.6802475, "via": "reconfig", "t": 1797332125.6809022}
+{"ev": "seen", "path": "/lab/auto/m8_018/config", "ts": 1797332127.3416839, "t": 1797332127.3417273}
+{"ev": "reconcile", "n_dirs": 39, "n_requested": 19, "dur": 0.0013561248779296875, "t": 1797332130.9922917}
+{"ev": "seen", "path": "/lab/auto/m8_019/config", "ts": 1797332142.3391564, "t": 1797332142.3391795}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 20, "n_requested": 20, "dur": 6.381688594818115, "msg": "committed", "t": 1797332162.089931}
+{"ev": "covered", "path": "/lab/auto/m8_018/config", "seen": 1797332127.3416839, "ts": 1797332162.0898576, "via": "reconfig", "t": 1797332162.0901704}
+{"ev": "covered", "path": "/lab/auto/m8_019/config", "seen": 1797332142.3391564, "ts": 1797332162.0898576, "via": "reconfig", "t": 1797332162.090222}
+{"ev": "reconcile", "n_dirs": 41, "n_requested": 20, "dur": 0.006284475326538086, "t": 1797332431.021195}

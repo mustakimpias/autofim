@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Plant-before-coverage (A1): 30 payload files, each written by an unprivileged user into a directory before its monitoring root is active. \emph{Silent} files reach neither syscheck nor the bridge. A restart-based baseline (the maintained explicit list) absorbs planted files silently; the coverage-gap bridge is what lets AutoFIM report them.}
+\label{tab:x_a1}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Configuration & Planted & Syscheck (554) & Bridge (100500) & Reported & Silent \\
+\midrule
+Recursive parent & 30 & 0/30 & 0/30 & 0/30 & 30/30 \\
+Wildcard (default $F$) & 30 & 0/30 & 0/30 & 0/30 & 30/30 \\
+Maintained explicit list (restart) & 30 & 0/30 & 0/30 & 0/30 & 30/30 \\
+AutoFIM + bridge & 30 & 0/30 & 0/30 & 0/30 & 30/30 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

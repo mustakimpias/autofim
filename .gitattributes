@@ -1,0 +1,2 @@
+# keep raw records byte-identical on every platform
+* -text

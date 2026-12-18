@@ -1,0 +1,56 @@
+﻿[14:58:38] prep user ...
+user ready
+[14:58:38] prep user exit=0
+[14:58:38] mgr bridge rules ...
+2
+rules OK (not yet loaded)
+active
+[14:59:05] mgr bridge rules exit=0
+[14:59:05] static F=43200 ...
+ApplyResult(changed=True, restarted=True, rolled_back=False, old_hash='269ac3712a920e0c7d1197f05fa1fd1227afc230f88f18cebd02a17fc8e6d9a9', new_hash='fda36534de42efbf18ab95ee4b8d104a27eeadc127b05a815516b20547d3c75c', message='committed')
+[14:59:35] static F=43200 exit=0
+[14:59:35] A1 recursive ...
+PermissionError: [Errno 13] Permission denied: '/lab/parent/x1_029'
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/parent/x1_029/planted_029.txt'
+a1 recursive: done
+[15:05:35] A1 recursive exit=0
+[15:05:35] A1 wildcard ...
+PermissionError: [Errno 13] Permission denied: '/lab/wild/x1_wildcard_029'
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/wild/x1_wildcard_029/config/planted_029.txt'
+a1 wildcard: done
+[15:11:32] A1 wildcard exit=0
+[15:11:32] A1 explicit list ...
+PermissionError: [Errno 13] Permission denied: '/lab/xplist'
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/xplist/x1_explicit_029/config/planted_029.txt'
+a1 explicit: done
+[15:23:58] A1 explicit list exit=0
+[15:23:58] AutoFIM up ...
+active
+{"ev": "covered", "path": "/lab/auto/m8_015/config", "seen": 1797369839.227625, "ts": 1797369846.9573379, "via": "reconfig", "t": 1797369846.9596024}
+{"ev": "covered", "path": "/lab/auto/m8_011/config", "seen": 1797369839.227625, "ts": 1797369846.9573379, "via": "reconfig", "t": 1797369846.9596138}
+[15:24:10] AutoFIM up exit=0
+[15:24:10] A1 autofim+bridge ...
+PermissionError: [Errno 13] Permission denied: '/lab/auto/x1_autofim_029'
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/auto/x1_autofim_029/config/planted_029.txt'
+a1 autofim: done
+[15:29:59] A1 autofim+bridge exit=0
+[15:29:59] A2 restart window ...
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/auto/watched/config/a2_01737.txt'
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/auto/watched/config/a2_01738.txt'
+a2: done
+[15:41:25] A2 restart window exit=0
+[15:41:25] collect agent ...
+[15:41:53] collect agent exit=0
+[15:41:53] collect manager ...
+[15:41:54] collect manager exit=0
+X2 DONE

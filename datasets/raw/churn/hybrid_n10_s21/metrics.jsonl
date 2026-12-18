@@ -1,0 +1,56 @@
+{"ev": "reconcile", "n_dirs": 2, "n_requested": 0, "dur": 0.0028696060180664062, "t": 1797317450.8220742}
+{"ev": "apply", "changed": false, "restarted": false, "rolled_back": false, "n_entries": 0, "n_requested": 0, "dur": 0.0, "msg": "unchanged", "t": 1797317450.8220742}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00000\\config", "ts": 1797317453.9257329, "t": 1797317453.9267328}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00000\\bin", "ts": 1797317453.9257329, "t": 1797317453.9267328}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 2, "n_requested": 2, "dur": 1.0164496898651123, "msg": "committed", "t": 1797317456.9627755}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00000\\config", "seen": 1797317453.9257329, "ts": 1797317456.9627755, "via": "reconfig", "t": 1797317456.9627755}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00000\\bin", "seen": 1797317453.9257329, "ts": 1797317456.9627755, "via": "reconfig", "t": 1797317456.9627755}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00001\\config", "ts": 1797317457.832043, "t": 1797317457.832043}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00001\\bin", "ts": 1797317457.832043, "t": 1797317457.832043}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 4, "n_requested": 4, "dur": 1.01603364944458, "msg": "committed", "t": 1797317460.866611}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00001\\config", "seen": 1797317457.832043, "ts": 1797317460.866611, "via": "reconfig", "t": 1797317460.8676195}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00001\\bin", "seen": 1797317457.832043, "ts": 1797317460.866611, "via": "reconfig", "t": 1797317460.8676195}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00002\\config", "ts": 1797317467.7271228, "t": 1797317467.7271228}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00002\\bin", "ts": 1797317467.7271228, "t": 1797317467.7271228}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00003 with space\\config", "ts": 1797317468.7448792, "t": 1797317468.7458756}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00003 with space\\bin", "ts": 1797317468.7448792, "t": 1797317468.7458756}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 8, "n_requested": 8, "dur": 1.01808762550354, "msg": "committed", "t": 1797317471.7769458}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00002\\config", "seen": 1797317467.7271228, "ts": 1797317471.7769458, "via": "reconfig", "t": 1797317471.7769458}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00002\\bin", "seen": 1797317467.7271228, "ts": 1797317471.7769458, "via": "reconfig", "t": 1797317471.7769458}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00003 with space\\config", "seen": 1797317468.7448792, "ts": 1797317471.7769458, "via": "reconfig", "t": 1797317471.7769458}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00003 with space\\bin", "seen": 1797317468.7448792, "ts": 1797317471.7769458, "via": "reconfig", "t": 1797317471.7769458}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00004 with space\\config", "ts": 1797317474.6361854, "t": 1797317474.6372}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00004 with space\\bin", "ts": 1797317474.6361854, "t": 1797317474.6372}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00005\\config", "ts": 1797317475.636494, "t": 1797317475.636494}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00005\\bin", "ts": 1797317475.636494, "t": 1797317475.636494}
+{"ev": "gone", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00005\\bin", "t": 1797317476.6504903}
+{"ev": "gone", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00005\\config", "t": 1797317476.6504903}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 10, "n_requested": 10, "dur": 1.0159857273101807, "msg": "committed", "t": 1797317479.6697462}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00004 with space\\config", "seen": 1797317474.6361854, "ts": 1797317479.6697462, "via": "reconfig", "t": 1797317479.6697462}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00004 with space\\bin", "seen": 1797317474.6361854, "ts": 1797317479.6697462, "via": "reconfig", "t": 1797317479.6697462}
+{"ev": "reconcile", "n_dirs": 27, "n_requested": 10, "dur": 0.0020558834075927734, "t": 1797317480.8877044}
+{"ev": "reconcile", "n_dirs": 27, "n_requested": 10, "dur": 0.0039577484130859375, "t": 1797317510.9503355}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00006\\config", "ts": 1797317512.3200827, "t": 1797317512.3200827}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00006\\bin", "ts": 1797317512.3200827, "t": 1797317512.3200827}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 12, "n_requested": 12, "dur": 1.013493537902832, "msg": "committed", "t": 1797317515.3833284}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00006\\config", "seen": 1797317512.3200827, "ts": 1797317515.3833284, "via": "reconfig", "t": 1797317515.3833284}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00006\\bin", "seen": 1797317512.3200827, "ts": 1797317515.3833284, "via": "reconfig", "t": 1797317515.3833284}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00007 with space\\config", "ts": 1797317518.0610461, "t": 1797317518.0610461}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00007 with space\\bin", "ts": 1797317518.0610461, "t": 1797317518.0610461}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 14, "n_requested": 14, "dur": 1.0141527652740479, "msg": "committed", "t": 1797317521.088924}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00007 with space\\config", "seen": 1797317518.0610461, "ts": 1797317521.088924, "via": "reconfig", "t": 1797317521.088924}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00007 with space\\bin", "seen": 1797317518.0610461, "ts": 1797317521.088924, "via": "reconfig", "t": 1797317521.088924}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00008&R&D'x\\config", "ts": 1797317522.1693091, "t": 1797317522.1693091}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00008&R&D'x\\bin", "ts": 1797317522.1693091, "t": 1797317522.1693091}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 16, "n_requested": 16, "dur": 1.0108487606048584, "msg": "committed", "t": 1797317525.2236297}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00008&R&D'x\\config", "seen": 1797317522.1693091, "ts": 1797317525.2236297, "via": "reconfig", "t": 1797317525.2236297}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00008&R&D'x\\bin", "seen": 1797317522.1693091, "ts": 1797317525.2236297, "via": "reconfig", "t": 1797317525.2236297}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\config", "ts": 1797317525.2236297, "t": 1797317525.2236297}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\bin", "ts": 1797317525.2236297, "t": 1797317525.2236297}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 18, "n_requested": 18, "dur": 1.013110637664795, "msg": "committed", "t": 1797317528.2898865}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\config", "seen": 1797317525.2236297, "ts": 1797317528.2898865, "via": "reconfig", "t": 1797317528.2898865}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\hybrid_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\bin", "seen": 1797317525.2236297, "ts": 1797317528.2898865, "via": "reconfig", "t": 1797317528.2898865}
+{"ev": "reconcile", "n_dirs": 47, "n_requested": 18, "dur": 0.0, "t": 1797317540.978732}
+{"ev": "reconcile", "n_dirs": 47, "n_requested": 18, "dur": 0.005019426345825195, "t": 1797317570.995927}
+{"ev": "dropped", "n": 0, "t": 1797317599.579896}
+{"ev": "end", "restarts": 8, "commits": 8, "bridged": 45, "t": 1797317599.579896}

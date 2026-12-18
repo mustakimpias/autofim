@@ -1,0 +1,13 @@
+<!-- Manager: /var/ossec/etc/rules/local_rules.xml  (custom rule IDs 100500-100503) -->
+<group name="autofim,syscheck_bridge,">
+  <rule id="100500" level="5">
+    <decoded_as>json</decoded_as>
+    <field name="autofim_bridge">true</field>
+    <description>AutoFIM bridge: file event in a directory not yet covered by Wazuh FIM: $(action) $(path)</description>
+  </rule>
+  <rule id="100501" level="7">
+    <if_sid>100500</if_sid>
+    <action>deleted</action>
+    <description>AutoFIM bridge: file deleted during coverage gap: $(path)</description>
+  </rule>
+</group>

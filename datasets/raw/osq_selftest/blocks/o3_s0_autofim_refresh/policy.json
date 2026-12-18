@@ -1,0 +1,1 @@
+{"scopes": ["/lab/osq/s0_o3_autofim_refresh"], "max_depth": 4, "rules": [{"include": "/lab/osq/s0_o3_autofim_refresh/*/config", "attrs": {"realtime": "yes"}}], "exclude": []}

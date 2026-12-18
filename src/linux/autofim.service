@@ -1,0 +1,23 @@
+[Unit]
+Description=AutoFIM v2 - adaptive Wazuh FIM monitoring-root manager
+After=wazuh-agent.service
+Wants=wazuh-agent.service
+
+[Service]
+Type=simple
+Environment=PYTHONPATH=/opt/autofim
+ExecStart=/usr/bin/python3 -s -m autofim run --policy /etc/autofim/policy.json \
+  --conf /var/ossec/etc/ossec.conf --state /var/lib/autofim --agent systemd \
+  --mode hybrid --debounce 2 --max-delay 10 --min-restart-interval 30 --reconcile 300 \
+  --auto-insert-markers --bridge-log /var/lib/autofim/bridge.json \
+  --audit-log /var/lib/autofim/audit.jsonl --metrics /var/lib/autofim/metrics.jsonl
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+ProtectHome=read-only
+ProtectSystem=strict
+ReadWritePaths=/var/ossec/etc /var/lib/autofim
+
+[Install]
+WantedBy=multi-user.target

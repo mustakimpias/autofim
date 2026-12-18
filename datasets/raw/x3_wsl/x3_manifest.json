@@ -1,0 +1,706 @@
+[
+ {
+  "trial": 0,
+  "arm": "recursive",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 0,
+  "arm": "recursive",
+  "phase": "rotate",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 0,
+  "arm": "stale_wildcard",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 0,
+  "arm": "stale_wildcard",
+  "phase": "rotate",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 0,
+  "arm": "explicit",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 0,
+  "arm": "explicit",
+  "phase": "rotate",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 0,
+  "arm": "autofim",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 0,
+  "arm": "autofim",
+  "phase": "rotate",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t00/alpha/config",
+   "beta": "/lab/x3/t00/beta/config",
+   "gamma": "/lab/x3/t00/gamma/config"
+  },
+  "labels": [
+   "gamma",
+   "alpha",
+   "beta"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "recursive",
+  "phase": "initial",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "recursive",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "stale_wildcard",
+  "phase": "initial",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "stale_wildcard",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "explicit",
+  "phase": "initial",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "explicit",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "autofim",
+  "phase": "initial",
+  "approved": [
+   "beta",
+   "gamma"
+  ],
+  "excluded": [
+   "alpha"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 1,
+  "arm": "autofim",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t01/alpha/config",
+   "beta": "/lab/x3/t01/beta/config",
+   "gamma": "/lab/x3/t01/gamma/config"
+  },
+  "labels": [
+   "beta",
+   "gamma",
+   "alpha"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "recursive",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "recursive",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "stale_wildcard",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "stale_wildcard",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "explicit",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "explicit",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "autofim",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 2,
+  "arm": "autofim",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t02/alpha/config",
+   "beta": "/lab/x3/t02/beta/config",
+   "gamma": "/lab/x3/t02/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "beta",
+   "gamma"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "recursive",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "recursive",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "stale_wildcard",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "stale_wildcard",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "explicit",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "explicit",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "autofim",
+  "phase": "initial",
+  "approved": [
+   "alpha",
+   "gamma"
+  ],
+  "excluded": [
+   "beta"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ },
+ {
+  "trial": 3,
+  "arm": "autofim",
+  "phase": "rotate",
+  "approved": [
+   "alpha",
+   "beta"
+  ],
+  "excluded": [
+   "gamma"
+  ],
+  "cfg_of": {
+   "alpha": "/lab/x3/t03/alpha/config",
+   "beta": "/lab/x3/t03/beta/config",
+   "gamma": "/lab/x3/t03/gamma/config"
+  },
+  "labels": [
+   "alpha",
+   "gamma",
+   "beta"
+  ]
+ }
+]

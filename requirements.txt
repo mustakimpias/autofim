@@ -1,0 +1,9 @@
+# runtime
+watchdog>=4.0
+# experiments / analysis
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+psutil>=6.0
+pytest>=8.0

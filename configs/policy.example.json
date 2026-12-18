@@ -1,0 +1,14 @@
+{
+  "scopes": ["/home", "/var/www", "/srv"],
+  "max_depth": 6,
+  "one_filesystem": true,
+  "budget": null,
+  "rules": [
+    {"include": "/home/*/.ssh",            "attrs": {"realtime": "yes", "report_changes": "no"}},
+    {"include": "/home/*/public_html",     "attrs": {"realtime": "yes"}},
+    {"include": "/var/www/*",              "attrs": {"realtime": "yes"}},
+    {"include": "/srv/*/config",           "attrs": {"realtime": "yes"}},
+    {"include": "/srv/*/bin",              "attrs": {"realtime": "yes"}}
+  ],
+  "exclude": ["**/node_modules", "**/.cache", "**/__pycache__", "**/tmp"]
+}

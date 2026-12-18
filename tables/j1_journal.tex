@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Controlled journal study J1 (independent Hyper-V testbed; 16 blocks, each holding the four conditions once in Latin-square order). Each cell counts approved actions with at least one exact-action manager record (native rule 554/550/553 or journal rule 100500/100501) by the 120\,s deadline; ``$\le$3\,s'' counts those received within 3\,s of the operation. Withdrawn: manager records for actions on a root whose journal eligibility was revoked before the request. Recomputed from per-session records.}
+\label{tab:j1}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Condition & Sessions & Approved actions & Native & Journal & Either & Either $\le$3\,s & Withdrawn matched \\
+\midrule
+restart, journal off & 16 & 576 & 210 & 0 & 210 & 210 & 0 \\
+restart, journal on & 16 & 576 & 210 & 576 & 576 & 213 & 0 \\
+sham, journal off & 16 & 576 & 576 & 0 & 576 & 576 & 0 \\
+sham, journal on & 16 & 576 & 576 & 576 & 576 & 576 & 0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

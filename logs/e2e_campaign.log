@@ -1,0 +1,39 @@
+﻿[02:51:57] manager: bridge rules ...
+2026/12/15 02:51:57 wazuh-analysisd: ERROR: Failure to read rule 100501. Field 'action' is static.
+2026/12/15 02:51:57 wazuh-analysisd: CRITICAL: (1220): Error loading the rules: 'etc/rules/local_rules.xml'.
+[02:51:57] manager: bridge rules exit=1
+[02:51:57] agent: refresh sources ...
+160-
+45:    <frequency>300</frequency>
+109:    <frequency>43200</frequency>
+2026/12/15 02:49:45 wazuh-syscheckd: INFO: (6016): Directory set for real time monitoring: '/lab/explicit'.
+2026/12/15 02:49:45 wazuh-syscheckd: INFO: (6016): Directory set for real time monitoring: '/lab/parent'.
+2026/12/15 02:49:46 wazuh-syscheckd: INFO: (6012): Real-time file integrity monitoring started.
+[02:51:58] agent: refresh sources exit=0
+[02:52:18] E1 native arms ...
+native: done
+[03:02:36] E1 native arms exit=0
+[03:02:36] E3 latency ...
+e3: done
+[03:07:32] E3 latency exit=0
+[03:07:32] E5 plain restarts ...
+e5: done
+[03:16:58] E5 plain restarts exit=0
+[03:16:58] install AutoFIM service ...
+ApplyResult(changed=True, restarted=True, rolled_back=True, old_hash='a1c865f90221e31147991114effb1ff85e89a687d49aef56c7935f29147a583f', new_hash='a1c865f90221e31147991114effb1ff85e89a687d49aef56c7935f29147a583f', message='agent failed health check; rolled back')
+Created symlink /etc/systemd/system/multi-user.target.wants/autofim.service → /etc/systemd/system/autofim.service.
+active
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.0003159046173095703, "t": 1797326285.0849466}
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.0003528594970703125, "t": 1797326303.555322}
+[03:18:33] install AutoFIM service exit=0
+[03:18:33] E1 AutoFIM arm ...
+autofim: done
+[03:28:49] E1 AutoFIM arm exit=0
+[03:28:49] E5b AutoFIM restarts ...
+e5b: done
+[03:36:08] E5b AutoFIM restarts exit=0
+[03:36:38] collect agent ...
+[03:36:38] collect agent exit=0
+[03:36:38] collect manager ...
+[03:36:39] collect manager exit=0
+CAMPAIGN DONE

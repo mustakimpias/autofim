@@ -1,0 +1,9 @@
+Configuration,Phase,H+ (required),H- (excess),req n,exc n
+Recursive parent,initial,100\%,100\%,24,12
+Recursive parent,rotate,100\%,100\%,24,12
+Stale wildcard,initial,100\%,0\%,24,12
+Stale wildcard,rotate,50\%,100\%,24,12
+Maintained list,initial,100\%,0\%,24,12
+Maintained list,rotate,100\%,0\%,24,12
+AutoFIM,initial,100\%,0\%,24,12
+AutoFIM,rotate,100\%,0\%,24,12

@@ -1,0 +1,3 @@
+{"scopes": ["/lab/auto"], "max_depth": 4,
+ "rules": [{"include": "/lab/auto/*/config", "attrs": {"realtime": "yes"}}],
+ "exclude": []}

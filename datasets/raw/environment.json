@@ -1,0 +1,9 @@
+{
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.12.10",
+ "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+ "logical_cpus": 12,
+ "ram_gib": 31.3,
+ "fs_lab": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab",
+ "time": "2026-12-15T01:48:28-0600"
+}

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Directory time-to-coverage (creation $\rightarrow$ verified configuration incl.\ 1\,s mock restart) for 30 tenants over 120\,s, 2 seeds. Median CIs: bootstrap (5000 resamples). $\delta$: Cliff's delta vs.\ hybrid (all Holm-adjusted Mann--Whitney $p<0.05$ unless noted in text).}
+\label{tab:sensitivity}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Strategy & N & Median [95\% CI] (s) & Mean (s) & p95 (s) & Max (s) & Restarts/run & $\delta$ vs hyb. \\
+\midrule
+poll 1 s & 110 & 1.56 [1.50, 1.66] & 1.58 & 1.97 & 2.05 & 23.5 & -1.00 \\
+poll 5 s & 110 & 3.13 [2.55, 3.33] & 3.17 & 5.50 & 5.98 & 13.5 & -0.44 \\
+poll 10 s & 110 & 5.24 [4.51, 6.29] & 5.35 & 9.83 & 10.56 & 8.5 & 0.24 \\
+poll 30 s & 110 & 15.50 [11.43, 17.99] & 14.62 & 27.48 & 29.91 & 3.5 & 0.67 \\
+poll 60 s & 110 & 35.25 [31.98, 39.74] & 32.63 & 57.49 & 59.92 & 2.0 & 0.80 \\
+event & 110 & 4.07 [4.05, 4.08] & 4.26 & 5.74 & 6.08 & 15.0 & 0.03 \\
+hybrid & 110 & 4.04 [4.04, 4.07] & 4.26 & 5.75 & 6.10 & 15.0 & -- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

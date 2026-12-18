@@ -1,0 +1,12 @@
+{
+  "scopes": ["C:/Users", "C:/inetpub/wwwroot"],
+  "max_depth": 5,
+  "one_filesystem": true,
+  "budget": 200,
+  "rules": [
+    {"include": "C:/Users/*/Documents", "attrs": {"realtime": "yes"}},
+    {"include": "C:/Users/*/Desktop",   "attrs": {"realtime": "yes"}},
+    {"include": "C:/inetpub/wwwroot/*", "attrs": {"realtime": "yes"}}
+  ],
+  "exclude": ["**/AppData", "**/node_modules"]
+}

@@ -1,0 +1,121 @@
+arm,trial,rt_onset_s,first_report_s,probes,detected,realtime,autofim_covered_s,probe0_detected,run
+explicit,0,,,18,0,0,,False,default frequency (43200 s)
+explicit,1,,,18,0,0,,False,default frequency (43200 s)
+explicit,2,,,18,0,0,,False,default frequency (43200 s)
+explicit,3,,,18,0,0,,False,default frequency (43200 s)
+explicit,4,,,18,0,0,,False,default frequency (43200 s)
+explicit,5,,,18,0,0,,False,default frequency (43200 s)
+explicit,6,,,18,0,0,,False,default frequency (43200 s)
+explicit,7,,,18,0,0,,False,default frequency (43200 s)
+explicit,8,,,18,0,0,,False,default frequency (43200 s)
+explicit,9,,,18,0,0,,False,default frequency (43200 s)
+explicit,10,,,18,0,0,,False,default frequency (43200 s)
+explicit,11,,,18,0,0,,False,default frequency (43200 s)
+explicit,12,,,18,0,0,,False,default frequency (43200 s)
+explicit,13,,,18,0,0,,False,default frequency (43200 s)
+explicit,14,,,18,0,0,,False,default frequency (43200 s)
+explicit,15,,,18,0,0,,False,default frequency (43200 s)
+explicit,16,,,18,0,0,,False,default frequency (43200 s)
+explicit,17,,,18,0,0,,False,default frequency (43200 s)
+explicit,18,,,18,0,0,,False,default frequency (43200 s)
+explicit,19,,,18,0,0,,False,default frequency (43200 s)
+recursive,0,0.04794597625732422,0.05074810981750488,18,18,18,,True,default frequency (43200 s)
+recursive,1,0.055963993072509766,0.10464096069335938,18,18,18,,True,default frequency (43200 s)
+recursive,2,0.05864095687866211,0.07171893119812012,18,18,18,,True,default frequency (43200 s)
+recursive,3,0.06102395057678223,0.09625697135925293,18,18,18,,True,default frequency (43200 s)
+recursive,4,0.05972695350646973,0.08600187301635742,18,18,18,,True,default frequency (43200 s)
+recursive,5,0.051506996154785156,0.07688617706298828,18,18,18,,True,default frequency (43200 s)
+recursive,6,0.061784982681274414,0.08662199974060059,18,18,18,,True,default frequency (43200 s)
+recursive,7,0.05867290496826172,0.09924793243408203,18,18,18,,True,default frequency (43200 s)
+recursive,8,0.06153082847595215,0.0939629077911377,18,18,18,,True,default frequency (43200 s)
+recursive,9,0.06478595733642578,0.0930318832397461,18,18,18,,True,default frequency (43200 s)
+recursive,10,0.0611879825592041,0.09375596046447754,18,18,18,,True,default frequency (43200 s)
+recursive,11,0.06667494773864746,0.09927105903625488,18,18,18,,True,default frequency (43200 s)
+recursive,12,0.06612396240234375,1.1005361080169678,18,18,18,,True,default frequency (43200 s)
+recursive,13,0.06705284118652344,0.10020685195922852,18,18,18,,True,default frequency (43200 s)
+recursive,14,0.06435394287109375,0.09597611427307129,18,18,18,,True,default frequency (43200 s)
+recursive,15,0.06897807121276855,1.1013519763946533,18,18,18,,True,default frequency (43200 s)
+recursive,16,0.06752800941467285,0.10548090934753418,18,18,18,,True,default frequency (43200 s)
+recursive,17,0.06664896011352539,0.10439896583557129,18,18,18,,True,default frequency (43200 s)
+recursive,18,0.06532979011535645,0.10474395751953125,18,18,18,,True,default frequency (43200 s)
+recursive,19,0.0626530647277832,0.1010279655456543,18,18,18,,True,default frequency (43200 s)
+wildcard,0,,,18,0,0,,False,default frequency (43200 s)
+wildcard,1,,,18,0,0,,False,default frequency (43200 s)
+wildcard,2,,,18,0,0,,False,default frequency (43200 s)
+wildcard,3,,,18,0,0,,False,default frequency (43200 s)
+wildcard,4,,,18,0,0,,False,default frequency (43200 s)
+wildcard,5,,,18,0,0,,False,default frequency (43200 s)
+wildcard,6,,,18,0,0,,False,default frequency (43200 s)
+wildcard,7,,,18,0,0,,False,default frequency (43200 s)
+wildcard,8,,,18,0,0,,False,default frequency (43200 s)
+wildcard,9,,,18,0,0,,False,default frequency (43200 s)
+wildcard,10,,,18,0,0,,False,default frequency (43200 s)
+wildcard,11,,,18,0,0,,False,default frequency (43200 s)
+wildcard,12,,,18,0,0,,False,default frequency (43200 s)
+wildcard,13,,,18,0,0,,False,default frequency (43200 s)
+wildcard,14,,,18,0,0,,False,default frequency (43200 s)
+wildcard,15,,,18,0,0,,False,default frequency (43200 s)
+wildcard,16,,,18,0,0,,False,default frequency (43200 s)
+wildcard,17,,,18,0,0,,False,default frequency (43200 s)
+wildcard,18,,,18,0,0,,False,default frequency (43200 s)
+wildcard,19,,,18,0,0,,False,default frequency (43200 s)
+wildcard (F=300 s),0,299.506884098053,298.4849650859833,18,18,2,,True,frequency 300 s
+wildcard (F=300 s),1,300.6411828994751,284.0942499637604,18,18,2,,True,frequency 300 s
+wildcard (F=300 s),2,300.0498938560486,268.54884791374207,18,18,2,,True,frequency 300 s
+wildcard (F=300 s),3,300.6097459793091,255.04537892341614,18,18,2,,True,frequency 300 s
+wildcard (F=300 s),4,240.0512249469757,239.5358009338379,18,18,3,,True,frequency 300 s
+wildcard (F=300 s),5,240.64336895942688,225.14984011650085,18,18,3,,True,frequency 300 s
+wildcard (F=300 s),6,240.04786610603333,209.59803295135498,18,18,3,,True,frequency 300 s
+wildcard (F=300 s),7,240.05679988861084,195.5334348678589,18,18,3,,True,frequency 300 s
+wildcard (F=300 s),8,180.05190992355347,180.57354497909546,18,18,4,,True,frequency 300 s
+wildcard (F=300 s),9,180.06388688087463,165.60875797271729,18,18,4,,True,frequency 300 s
+wildcard (F=300 s),10,180.0452709197998,151.54158687591553,18,18,4,,True,frequency 300 s
+wildcard (F=300 s),11,180.05917406082153,136.5681631565094,18,18,4,,True,frequency 300 s
+wildcard (F=300 s),12,120.05526185035706,121.60631585121155,18,18,5,,True,frequency 300 s
+wildcard (F=300 s),13,120.06243896484375,106.63428902626038,18,18,5,,True,frequency 300 s
+wildcard (F=300 s),14,90.05700206756592,92.56830501556396,18,18,6,,True,frequency 300 s
+wildcard (F=300 s),15,90.06033110618591,77.59044098854065,18,18,6,,True,frequency 300 s
+wildcard (F=300 s),16,60.05739617347717,62.620124101638794,18,18,7,,True,frequency 300 s
+wildcard (F=300 s),17,60.06683707237244,47.646170139312744,18,18,7,,True,frequency 300 s
+wildcard (F=300 s),18,45.06683087348938,33.572274923324585,18,18,8,,True,frequency 300 s
+wildcard (F=300 s),19,20.05381488800049,18.59572982788086,18,18,10,,True,frequency 300 s
+AutoFIM (run 1),0,90.05076003074646,90.08093404769897,18,6,6,90.91410541534424,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),1,90.04620409011841,90.04633212089539,18,6,6,75.90950345993042,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),2,60.63572597503662,60.66505789756775,18,7,7,61.49722933769226,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),3,45.0522620677948,45.0812029838562,18,8,8,45.91137433052063,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),4,30.638947010040283,30.670029878616333,18,9,9,31.496201276779175,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),5,15.056530952453613,15.133821964263916,18,11,11,15.911993265151978,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),6,45.05545616149902,45.0779709815979,18,8,8,38.38816213607788,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),7,20.051566123962402,20.051814079284668,18,10,10,23.3870050907135,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),8,5.052525043487549,5.091990947723389,18,14,14,8.386182069778442,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),9,30.05078911781311,30.079941034317017,18,9,9,31.727955102920532,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),10,15.054265022277832,15.086922883987427,18,11,11,16.729937076568604,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),11,45.05529308319092,45.08159399032593,18,8,8,39.09107708930969,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),12,30.05454421043396,30.082277059555054,18,9,9,24.088760137557983,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),13,8.046144962310791,8.049843072891235,18,13,13,9.087326049804688,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),14,30.055778980255127,30.088084936141968,18,9,9,31.46965456008911,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),15,15.058571100234985,15.095178127288818,18,11,11,16.470747709274292,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),16,45.06163287162781,45.08973288536072,18,8,8,39.85062527656555,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),17,20.053434133529663,20.471935987472534,18,10,10,24.84682846069336,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),18,5.057988882064819,5.511487007141113,18,14,14,9.84537935256958,False,run 1 (includes setup rollbacks)
+AutoFIM (run 1),19,30.677041053771973,30.699182987213135,18,9,9,33.18265676498413,False,run 1 (includes setup rollbacks)
+AutoFIM (run 2),0,330.0640239715576,8.051037073135376,18,12,12,8.37313461303711,False,run 2
+AutoFIM (run 2),1,30.048907041549683,30.058769941329956,18,9,9,30.691423892974854,False,run 2
+AutoFIM (run 2),2,180.04539680480957,15.065817832946777,18,10,10,15.692471742630005,False,run 2
+AutoFIM (run 2),3,240.044517993927,45.06394910812378,18,7,7,38.02864098548889,False,run 2
+AutoFIM (run 2),4,300.04774808883667,20.049916982650757,18,8,8,23.030608892440796,False,run 2
+AutoFIM (run 2),5,5.04270601272583,5.054354906082153,18,14,14,8.024046897888184,False,run 2
+AutoFIM (run 2),6,90.05154299736023,30.094393014907837,18,8,8,29.33184266090393,False,run 2
+AutoFIM (run 2),7,180.04649090766907,15.092121124267578,18,9,9,14.329570770263672,False,run 2
+AutoFIM (run 2),8,240.04950189590454,45.07349181175232,18,7,7,36.671194314956665,False,run 2
+AutoFIM (run 2),9,120.04904389381409,20.050525903701782,18,9,9,21.671228408813477,False,run 2
+AutoFIM (run 2),10,45.05549907684326,45.088711977005005,18,8,8,44.54175138473511,False,run 2
+AutoFIM (run 2),11,90.49811387062073,30.536717891693115,18,8,8,29.989757299423218,False,run 2
+AutoFIM (run 2),12,180.0518720149994,15.093871116638184,18,9,9,14.54291033744812,False,run 2
+AutoFIM (run 2),13,45.53345203399658,45.558592081069946,18,8,8,36.36349940299988,False,run 2
+AutoFIM (run 2),14,120.06998610496521,20.05251717567444,18,9,9,20.91142439842224,False,run 2
+AutoFIM (run 2),15,5.511495113372803,5.554661989212036,18,14,14,6.37256932258606,False,run 2
+AutoFIM (run 2),16,90.07163906097412,30.08830714225769,18,8,8,27.244438409805298,False,run 2
+AutoFIM (run 2),17,60.06318402290344,10.051634073257446,18,11,11,12.243765354156494,False,run 2
+AutoFIM (run 2),18,45.065934896469116,45.0974907875061,18,8,8,33.567737102508545,False,run 2
+AutoFIM (run 2),19,20.040502071380615,20.04409909248352,18,10,10,18.558345317840576,False,run 2

@@ -1,0 +1,12 @@
+\begin{table*}[t]\centering\footnotesize
+\caption{X4: measured scope semantics of five monitor configurations (WSL2 Ubuntu~22.04, kernel shared with the testbed; 3 trials, randomized arm order). Pattern: \texttt{<base>/*/config}; \texttt{uploads} siblings are negative controls. Onset: files existing when the monitor starts. New dirs: probes 50\,ms / $\geq$30\,s / all offsets after \texttt{mkdir}. Restart: file creations every 0.2\,s inside vs.\ outside monitor-restart windows. Latency: median from write to the monitor's event timestamp (osquery: 1\,s resolution).}
+\label{tab:x4}
+\begin{tabular}{lcccccccc}\toprule
+Monitor & Onset & New 50\,ms & New $\geq$30\,s & New all & Neg.\ ctrl & Restart in & Restart out & Lat.\ (s)\\\midrule
+osquery (\texttt{\%} pattern) & 0/15 & 0/30 & 0/60 & 0/150 & 0/150 & 68/93 & 1245/1248 & -- \\
+osquery, refresh 60\,s & 0/15 & 0/30 & 0/60 & 0/150 & 0/150 & 85/105 & 1238/1241 & -- \\
+Auditbeat (recursive parent) & 15/15 & 30/30 & 60/60 & 150/150 & 150/150 & 414/414 & 924/924 & -0.00 \\
+Tetragon (prefix) & 0/15 & 30/30 & 60/60 & 150/150 & 150/150 & 55/133 & 1199/1199 & -0.00 \\
+\bottomrule\end{tabular}
+\\[2pt]\footnotesize Not run: auditd (kernel audit unavailable: Error sending status request (Operation not permitted))
+\end{table*}

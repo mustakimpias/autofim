@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{End-to-end E3: Wazuh alert latency (manager \texttt{alerts.json} timestamp minus operation time; one shared kernel clock) in a real-time monitored directory.}
+\label{tab:e2e_e3}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Operation & N & Detected & Median (ms) & p95 (ms) & Max (ms) \\
+\midrule
+create & 100 & 100/100 & 1 & 4 & 5 \\
+modify & 100 & 100/100 & 1 & 4 & 5 \\
+delete & 100 & 100/100 & 1 & 2 & 3 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

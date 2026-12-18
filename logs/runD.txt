@@ -1,0 +1,6 @@
+{"strategy": "v1like-poll60", "n": 0, "seed": 41, "precision": 1.0, "recall": 1.0, "n_final_entries": 8000, "n_ideal_roots": 8000}
+{"strategy": "poll1", "n": 0, "seed": 41, "precision": 1.0, "recall": 1.0, "n_final_entries": 8000, "n_ideal_roots": 8000}
+{"strategy": "poll5", "n": 0, "seed": 41, "precision": 1.0, "recall": 1.0, "n_final_entries": 8000, "n_ideal_roots": 8000}
+{"strategy": "poll60", "n": 0, "seed": 41, "precision": 1.0, "recall": 1.0, "n_final_entries": 8000, "n_ideal_roots": 8000}
+{"strategy": "event", "n": 0, "seed": 41, "precision": 1.0, "recall": 1.0, "n_final_entries": 8000, "n_ideal_roots": 8000}
+{"strategy": "hybrid", "n": 0, "seed": 41, "precision": 1.0, "recall": 1.0, "n_final_entries": 8000, "n_ideal_roots": 8000}

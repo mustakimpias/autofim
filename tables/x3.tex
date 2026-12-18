@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Authorization change (X3), 4 trials with randomized project labels. H+ is the share of required operations that alerted; H- is the share of operations in withdrawn projects that still alerted (lower is better). After rotation the over-broad configurations keep monitoring the withdrawn project; the maintained list and AutoFIM do not, and they agree.}
+\label{tab:x3}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{llrrrr}
+\toprule
+Configuration & Phase & H+ (required) & H- (excess) & req n & exc n \\
+\midrule
+Recursive parent & initial & 100\% & 100\% & 24 & 12 \\
+Recursive parent & rotate & 100\% & 100\% & 24 & 12 \\
+Stale wildcard & initial & 100\% & 0\% & 24 & 12 \\
+Stale wildcard & rotate & 50\% & 100\% & 24 & 12 \\
+Maintained list & initial & 100\% & 0\% & 24 & 12 \\
+Maintained list & rotate & 100\% & 0\% & 24 & 12 \\
+AutoFIM & initial & 100\% & 0\% & 24 & 12 \\
+AutoFIM & rotate & 100\% & 0\% & 24 & 12 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

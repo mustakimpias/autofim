@@ -1,0 +1,7 @@
+--disable_events=false
+--enable_file_events=true
+--events_expiry=86400
+--logger_plugin=filesystem
+--logger_path=/var/log/osquery
+--disable_extensions=true
+--config_refresh=60

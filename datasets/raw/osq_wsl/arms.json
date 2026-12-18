@@ -1,0 +1,194 @@
+[
+ {
+  "phase": "o1",
+  "arm": "pattern_refresh",
+  "seed": 0,
+  "base": "/lab/osq/s0_o1_pattern_refresh",
+  "t_start": 1797540524.0000598,
+  "ready_s": 2.0072109699249268,
+  "results_off": 908485,
+  "n_events": 3
+ },
+ {
+  "phase": "o1",
+  "arm": "pattern",
+  "seed": 0,
+  "base": "/lab/osq/s0_o1_pattern",
+  "t_start": 1797541164.3444743,
+  "ready_s": 2.0152597427368164,
+  "results_off": 909391,
+  "n_events": 3
+ },
+ {
+  "phase": "o1",
+  "arm": "autofim",
+  "seed": 0,
+  "base": "/lab/osq/s0_o1_autofim",
+  "t_start": 1797541804.3735719,
+  "ready_s": 3.031658887863159,
+  "results_off": 910273,
+  "autofim_rc": 0,
+  "n_events": 663
+ },
+ {
+  "phase": "o1",
+  "arm": "autofim_refresh",
+  "seed": 0,
+  "base": "/lab/osq/s0_o1_autofim_refresh",
+  "t_start": 1797542446.2374368,
+  "ready_s": 3.039642810821533,
+  "results_off": 1107799,
+  "autofim_rc": 0,
+  "n_events": 549
+ },
+ {
+  "phase": "o1",
+  "arm": "recursive",
+  "seed": 0,
+  "base": "/lab/osq/s0_o1_recursive",
+  "t_start": 1797543088.5393333,
+  "ready_s": 2.0285205841064453,
+  "results_off": 1275631,
+  "n_events": 2172
+ },
+ {
+  "phase": "o3",
+  "arm": "autofim",
+  "seed": 0,
+  "base": "/lab/osq/s0_o3_autofim",
+  "ready_s": 4.045288801193237,
+  "results_off": 1921141,
+  "triggers": [
+   1797543810.8170705,
+   1797543850.1667123,
+   1797543889.52903,
+   1797543928.8971655,
+   1797543967.6436372,
+   1797544007.01041,
+   1797544046.396504,
+   1797544085.7460396,
+   1797544124.4579465,
+   1797544163.8443515
+  ],
+  "autofim_rc": 0,
+  "n_events": 5807
+ },
+ {
+  "phase": "o3",
+  "arm": "autofim_refresh",
+  "seed": 0,
+  "base": "/lab/osq/s0_o3_autofim_refresh",
+  "ready_s": 4.030359983444214,
+  "results_off": 3647914,
+  "triggers": [
+   1797544308.2364497,
+   1797544346.9477904,
+   1797544386.317658,
+   1797544425.6556401,
+   1797544465.035603,
+   1797544503.7538419,
+   1797544543.1324563,
+   1797544582.4780917,
+   1797544621.827756,
+   1797544661.1863792
+  ],
+  "autofim_rc": 0,
+  "n_events": 6078
+ },
+ {
+  "phase": "o1",
+  "arm": "autofim",
+  "seed": 1,
+  "base": "/lab/osq/s1_o1_autofim",
+  "t_start": 1797544722.8474052,
+  "ready_s": 3.3623225688934326,
+  "results_off": 5503600,
+  "autofim_rc": 0,
+  "n_events": 661
+ },
+ {
+  "phase": "o1",
+  "arm": "autofim_refresh",
+  "seed": 1,
+  "base": "/lab/osq/s1_o1_autofim_refresh",
+  "t_start": 1797545364.8862445,
+  "ready_s": 4.042320966720581,
+  "results_off": 5700176,
+  "autofim_rc": 0,
+  "n_events": 555
+ },
+ {
+  "phase": "o1",
+  "arm": "pattern_refresh",
+  "seed": 1,
+  "base": "/lab/osq/s1_o1_pattern_refresh",
+  "t_start": 1797546007.9801004,
+  "ready_s": 3.027115821838379,
+  "results_off": 5869976,
+  "n_events": 3
+ },
+ {
+  "phase": "o1",
+  "arm": "recursive",
+  "seed": 1,
+  "base": "/lab/osq/s1_o1_recursive",
+  "t_start": 1797546648.4138367,
+  "ready_s": 2.3284878730773926,
+  "results_off": 5870882,
+  "n_events": 2164
+ },
+ {
+  "phase": "o1",
+  "arm": "pattern",
+  "seed": 1,
+  "base": "/lab/osq/s1_o1_pattern",
+  "t_start": 1797547288.54362,
+  "ready_s": 5.066742420196533,
+  "results_off": 6516042,
+  "n_events": 6
+ },
+ {
+  "phase": "o3",
+  "arm": "autofim_refresh",
+  "seed": 1,
+  "base": "/lab/osq/s1_o3_autofim_refresh",
+  "ready_s": 3.0240118503570557,
+  "results_off": 6517812,
+  "triggers": [
+   1797548013.32645,
+   1797548052.6635883,
+   1797548091.2535665,
+   1797548130.5655828,
+   1797548169.8898642,
+   1797548209.2329135,
+   1797548247.8750083,
+   1797548287.2224083,
+   1797548326.5714774,
+   1797548365.8578
+  ],
+  "autofim_rc": 0,
+  "n_events": 6053
+ },
+ {
+  "phase": "o3",
+  "arm": "autofim",
+  "seed": 1,
+  "base": "/lab/osq/s1_o3_autofim",
+  "ready_s": 8.335479974746704,
+  "results_off": 8371665,
+  "triggers": [
+   1797548514.4200265,
+   1797548553.7609203,
+   1797548592.3898828,
+   1797548631.7389548,
+   1797548671.0689838,
+   1797548710.3849728,
+   1797548749.0243812,
+   1797548788.3731837,
+   1797548827.6958375,
+   1797548867.0360584
+  ],
+  "autofim_rc": 0,
+  "n_events": 5546
+ }
+]

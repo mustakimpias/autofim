@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{End-to-end AutoFIM arm (shipped systemd settings: hybrid, 2\,s debounce, 30\,s minimum restart spacing; 20 new roots per run). Time from \texttt{mkdir} to verified coverage: run 1: median 31.5\,s, p95 76.7\,s, max 90.9\,s; run 2: median 22.4\,s, p95 38.4\,s, max 44.5\,s. Probes are split by whether they were written before or after their directory's verified coverage (cov.), and inside or outside an AutoFIM-triggered restart window. Bridge alerts exist only in run 2 (bridge rules were not loaded in run 1).}
+\label{tab:e2e_autofim}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{llrrrr}
+\toprule
+Run & Probe written & N & Wazuh alert & Bridge alert & Either \\
+\midrule
+run 1 & before cov., outside restart & 116 & 0/116 & n/a & n/a \\
+run 1 & before cov., in restart & 71 & 17/71 & n/a & n/a \\
+run 1 & after cov., outside restart & 156 & 156/156 & n/a & n/a \\
+run 1 & after cov., in restart & 17 & 17/17 & n/a & n/a \\
+run 2 & before cov., outside restart & 131 & 0/131 & 131/131 & 131/131 \\
+run 2 & before cov., in restart & 36 & 9/36 & 36/36 & 36/36 \\
+run 2 & after cov., outside restart & 176 & 176/176 & 16/176 & 176/176 \\
+run 2 & after cov., in restart & 17 & 1/17 & 17/17 & 17/17 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

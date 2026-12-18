@@ -1,0 +1,25 @@
+{
+  "file_paths": {
+    "autofim": [
+      "/lab/osq/s0_o3_autofim_refresh/pre_0/config/%%",
+      "/lab/osq/s0_o3_autofim_refresh/pre_1/config/%%",
+      "/lab/osq/s0_o3_autofim_refresh/pre_2/config/%%",
+      "/lab/osq/s0_o3_autofim_refresh/pre_3/config/%%",
+      "/lab/osq/s0_o3_autofim_refresh/pre_4/config/%%",
+      "/lab/osq/s0_o3_autofim_refresh/trig_00/config/%%",
+      "/lab/osq/s0_o3_autofim_refresh/trig_01/config/%%"
+    ],
+    "autofim_health": [
+      "/var/lib/autofim-osq/s0_o3_autofim_refresh/state/health/1182bb3f8856/%%"
+    ]
+  },
+  "options": {
+    "schedule_splay_percent": 0
+  },
+  "schedule": {
+    "autofim_fim": {
+      "interval": 2,
+      "query": "SELECT target_path, action, time FROM file_events;"
+    }
+  }
+}

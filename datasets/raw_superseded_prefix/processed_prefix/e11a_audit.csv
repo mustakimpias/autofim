@@ -1,0 +1,11 @@
+Case,v1 outcome,v1 restarts,v2 outcome,v2 restarts
+Plain first-level dirs,correct,1,correct,1
+Nested new dir,correct,1,correct,1
+Names with spaces,wrong entries,1,correct,1
+"XML metachar. (\&, ')",invalid XML,1,correct,1
+Markers absent,no entries written,1,refused (unchanged),0
+END marker missing,config truncated,1,refused (unchanged),0
+Duplicate START marker,correct,1,refused (unchanged),0
+Name starting with `-',correct,1,correct,1
+"5 runs, no FS change",correct,5,correct,1
+10 concurrent runs (x10),correct,10,correct,1

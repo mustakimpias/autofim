@@ -1,0 +1,27 @@
+﻿=== X_ALL start 12/17/2026 11:22:18 AM
+[11:22:23] prep user ...
+user ready
+[11:22:30] prep user exit=0
+[11:22:30] mgr bridge rules ...
+2
+rules OK (not yet loaded)
+active
+[11:22:48] mgr bridge rules exit=0
+[11:22:48] static F=43200 ...
+ApplyResult(changed=True, restarted=True, rolled_back=False, old_hash='269ac3712a920e0c7d1197f05fa1fd1227afc230f88f18cebd02a17fc8e6d9a9', new_hash='fda36534de42efbf18ab95ee4b8d104a27eeadc127b05a815516b20547d3c75c', message='committed')
+[11:23:17] static F=43200 exit=0
+[11:23:17] A1 recursive ...
+PermissionError: [Errno 13] Permission denied: '/lab/parent/x1_029'
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/parent/x1_029/planted_029.txt'
+a1 recursive: done
+[11:29:24] A1 recursive exit=0
+[11:29:24] A1 wildcard ...
+PermissionError: [Errno 13] Permission denied: '/lab/wild/x1_wildcard_029'
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/lab/wild/x1_wildcard_029/config/planted_029.txt'
+a1 wildcard: done
+[11:35:26] A1 wildcard exit=0
+[11:35:26] A1 explicit list ...

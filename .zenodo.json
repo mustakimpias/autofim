@@ -1,0 +1,41 @@
+{
+  "title": "AutoFIM: scope synthesis and coverage-gap bridging for real-time file integrity monitoring (code and data)",
+  "upload_type": "software",
+  "description": "Code, tests, experiment drivers, raw records and analysis scripts for the manuscript \"Blind by Configuration: Scope Lag and Reconfiguration Windows in Real-Time File Integrity Monitoring\". AutoFIM keeps the watch configuration of an unmodified Wazuh or osquery agent in step with the filesystem. The archive includes superseded and invalid experiment runs, labelled as such; see docs/03_experiment_ledger.md.",
+  "creators": [
+    {
+      "name": "Pias, Md Mustakim Musully",
+      "affiliation": "CYSECDIGITAL Lab, THM University of Applied Sciences, Friedberg, Germany"
+    },
+    {
+      "name": "Al Mahmud, Tarek Hasan",
+      "affiliation": "Department of Information and Communication Engineering, Islamic University, Kushtia, Bangladesh"
+    },
+    {
+      "name": "Islam, Md Zahidul",
+      "affiliation": "Department of Information and Communication Engineering, Islamic University, Kushtia, Bangladesh"
+    },
+    {
+      "name": "Khondoker, Rahamatullah",
+      "affiliation": "CYSECDIGITAL Lab, THM University of Applied Sciences, Friedberg, Germany"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "file integrity monitoring",
+    "host-based intrusion detection",
+    "Wazuh",
+    "osquery",
+    "monitoring coverage",
+    "configuration synthesis"
+  ],
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mustakimpias/autofim",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

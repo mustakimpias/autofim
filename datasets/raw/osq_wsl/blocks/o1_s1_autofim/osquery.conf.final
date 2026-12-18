@@ -1,0 +1,43 @@
+{
+  "file_paths": {
+    "autofim": [
+      "/lab/osq/s1_o1_autofim/new_00/config/%%",
+      "/lab/osq/s1_o1_autofim/new_01/config/%%",
+      "/lab/osq/s1_o1_autofim/new_02/config/%%",
+      "/lab/osq/s1_o1_autofim/new_03/config/%%",
+      "/lab/osq/s1_o1_autofim/new_04/config/%%",
+      "/lab/osq/s1_o1_autofim/new_05/config/%%",
+      "/lab/osq/s1_o1_autofim/new_06/config/%%",
+      "/lab/osq/s1_o1_autofim/new_07/config/%%",
+      "/lab/osq/s1_o1_autofim/new_08/config/%%",
+      "/lab/osq/s1_o1_autofim/new_09/config/%%",
+      "/lab/osq/s1_o1_autofim/new_10/config/%%",
+      "/lab/osq/s1_o1_autofim/new_11/config/%%",
+      "/lab/osq/s1_o1_autofim/new_12/config/%%",
+      "/lab/osq/s1_o1_autofim/new_13/config/%%",
+      "/lab/osq/s1_o1_autofim/new_14/config/%%",
+      "/lab/osq/s1_o1_autofim/new_15/config/%%",
+      "/lab/osq/s1_o1_autofim/new_16/config/%%",
+      "/lab/osq/s1_o1_autofim/new_17/config/%%",
+      "/lab/osq/s1_o1_autofim/new_18/config/%%",
+      "/lab/osq/s1_o1_autofim/new_19/config/%%",
+      "/lab/osq/s1_o1_autofim/pre_0/config/%%",
+      "/lab/osq/s1_o1_autofim/pre_1/config/%%",
+      "/lab/osq/s1_o1_autofim/pre_2/config/%%",
+      "/lab/osq/s1_o1_autofim/pre_3/config/%%",
+      "/lab/osq/s1_o1_autofim/pre_4/config/%%"
+    ],
+    "autofim_health": [
+      "/var/lib/autofim-osq/s1_o1_autofim/state/health/f3470ad3c557/%%"
+    ]
+  },
+  "options": {
+    "schedule_splay_percent": 0
+  },
+  "schedule": {
+    "autofim_fim": {
+      "interval": 2,
+      "query": "SELECT target_path, action, time FROM file_events;"
+    }
+  }
+}

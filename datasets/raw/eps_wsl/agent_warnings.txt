@@ -1,0 +1,20 @@
+23133:2026/12/17 11:38:20 wazuh-agentd: ERROR: (1137): Lost connection with manager. Setting lock.
+23136:2026/12/17 11:38:20 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23137:2026/12/17 11:38:20 wazuh-syscheckd: WARNING: Process locked due to agent is offline. Waiting for connection...
+23139:2026/12/17 11:38:21 wazuh-logcollector: WARNING: Process locked due to agent is offline. Waiting for connection...
+23140:2026/12/17 11:38:26 wazuh-syscheckd: WARNING: Process locked due to agent is offline. Waiting for connection...
+23142:2026/12/17 11:38:30 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23146:2026/12/17 11:38:30 wazuh-agentd: WARNING: (1218): Unable to send message to 'server': Transport endpoint is not connected
+23161:2026/12/17 11:39:21 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23236:2026/12/17 11:39:30 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23562:2026/12/17 11:39:40 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23564:2026/12/17 11:39:50 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23566:2026/12/17 11:39:59 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23568:2026/12/17 11:40:09 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23570:2026/12/17 11:40:09 wazuh-agentd: ERROR: (1208): Unable to connect to enrollment service at '[127.0.0.1]:1515'
+23571:2026/12/17 11:40:19 wazuh-agentd: WARNING: (4101): Waiting for server reply (not started). Tried: '127.0.0.1'. Ensure that the manager version is 'v4.14.1' or higher.
+23572:2026/12/17 11:40:19 wazuh-agentd: WARNING: Unable to connect to any server.
+23574:2026/12/17 11:40:19 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23576:2026/12/17 11:40:29 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.
+23587:2026/12/17 11:40:43 wazuh-logcollector: WARNING: Target 'agent' message queue is full (1024). Log lines may be lost.
+36627:2026/12/17 19:09:46 wazuh-agentd: ERROR: (1216): Unable to connect to '[127.0.0.1]:1514/tcp': 'Transport endpoint is not connected'.

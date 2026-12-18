@@ -1,0 +1,18 @@
+start 2026-12-17T14:48:43-06:00
+DONE o1_s0_pattern_refresh ready_s 2.0072109699249268 events 3
+DONE o1_s0_pattern ready_s 2.0152597427368164 events 3
+DONE o1_s0_autofim ready_s 3.031658887863159 events 663
+DONE o1_s0_autofim_refresh ready_s 3.039642810821533 events 549
+DONE o1_s0_recursive ready_s 2.0285205841064453 events 2172
+DONE o3_s0_autofim ready_s 4.045288801193237 events 5807
+DONE o3_s0_autofim_refresh ready_s 4.030359983444214 events 6078
+DONE o1_s1_autofim ready_s 3.3623225688934326 events 661
+DONE o1_s1_autofim_refresh ready_s 4.042320966720581 events 555
+DONE o1_s1_pattern_refresh ready_s 3.027115821838379 events 3
+DONE o1_s1_recursive ready_s 2.3284878730773926 events 2164
+DONE o1_s1_pattern ready_s 5.066742420196533 events 6
+DONE o3_s1_autofim_refresh ready_s 3.0240118503570557 events 6053
+DONE o3_s1_autofim ready_s 8.335479974746704 events 5546
+osq_run exit=0 2026-12-17T17:08:48-06:00
+copied to /mnt/c/Users/HP/Documents/AutoFIM-Research/AutoFIM/datasets/raw/osq_wsl
+OSQ_ALL done rc=0

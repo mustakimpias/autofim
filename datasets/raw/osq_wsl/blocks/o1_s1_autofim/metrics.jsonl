@@ -1,0 +1,65 @@
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/pre_2/config", "ts": 1797544723.2968879, "t": 1797544723.2973676}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/pre_0/config", "ts": 1797544723.2968879, "t": 1797544723.2974298}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/pre_1/config", "ts": 1797544723.2968879, "t": 1797544723.297447}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/pre_3/config", "ts": 1797544723.2968879, "t": 1797544723.2974596}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/pre_4/config", "ts": 1797544723.2968879, "t": 1797544723.2974715}
+{"ev": "reconcile", "n_dirs": 16, "n_requested": 5, "dur": 0.0006535053253173828, "t": 1797544723.297543}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 5, "n_requested": 5, "dur": 3.0275774002075195, "msg": "committed", "t": 1797544726.325501}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/pre_2/config", "seen": 1797544723.2968879, "ts": 1797544726.3254523, "via": "reconfig", "t": 1797544726.325613}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/pre_0/config", "seen": 1797544723.2968879, "ts": 1797544726.3254523, "via": "reconfig", "t": 1797544726.3256428}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/pre_1/config", "seen": 1797544723.2968879, "ts": 1797544726.3254523, "via": "reconfig", "t": 1797544726.3256624}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/pre_3/config", "seen": 1797544723.2968879, "ts": 1797544726.3254523, "via": "reconfig", "t": 1797544726.3256807}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/pre_4/config", "seen": 1797544723.2968879, "ts": 1797544726.3254523, "via": "reconfig", "t": 1797544726.325697}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_12/config", "ts": 1797544728.2682679, "t": 1797544728.2682877}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_00/config", "ts": 1797544743.2849708, "t": 1797544743.2849956}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 7, "n_requested": 7, "dur": 4.483945846557617, "msg": "committed", "t": 1797544760.8544998}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_12/config", "seen": 1797544728.2682679, "ts": 1797544760.8544674, "via": "reconfig", "t": 1797544760.854619}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_00/config", "seen": 1797544743.2849708, "ts": 1797544760.8544674, "via": "reconfig", "t": 1797544760.854644}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_08/config", "ts": 1797544760.8548343, "t": 1797544760.8548465}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_16/config", "ts": 1797544773.2709444, "t": 1797544773.2709672}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_06/config", "ts": 1797544787.6021793, "t": 1797544787.602202}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 10, "n_requested": 10, "dur": 4.101730108261108, "msg": "committed", "t": 1797544794.984304}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_08/config", "seen": 1797544760.8548343, "ts": 1797544794.9842696, "via": "reconfig", "t": 1797544794.9843931}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_16/config", "seen": 1797544773.2709444, "ts": 1797544794.9842696, "via": "reconfig", "t": 1797544794.984416}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_06/config", "seen": 1797544787.6021793, "ts": 1797544794.9842696, "via": "reconfig", "t": 1797544794.9844344}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_13/config", "ts": 1797544803.2726789, "t": 1797544803.2727008}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_09/config", "ts": 1797544818.2748024, "t": 1797544818.2748249}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 12, "n_requested": 12, "dur": 3.885753870010376, "msg": "committed", "t": 1797544828.8992643}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_13/config", "seen": 1797544803.2726789, "ts": 1797544828.8992093, "via": "reconfig", "t": 1797544828.8994071}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_09/config", "seen": 1797544818.2748024, "ts": 1797544828.8992093, "via": "reconfig", "t": 1797544828.899436}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_02/config", "ts": 1797544833.2717316, "t": 1797544833.271749}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_14/config", "ts": 1797544848.2797446, "t": 1797544848.2797627}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 14, "n_requested": 14, "dur": 5.506295204162598, "msg": "committed", "t": 1797544864.4409692}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_02/config", "seen": 1797544833.2717316, "ts": 1797544864.4409301, "via": "reconfig", "t": 1797544864.441104}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_14/config", "seen": 1797544848.2797446, "ts": 1797544864.4409301, "via": "reconfig", "t": 1797544864.441142}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_07/config", "ts": 1797544864.4413002, "t": 1797544864.4413116}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_18/config", "ts": 1797544878.2752266, "t": 1797544878.2752473}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_19/config", "ts": 1797544893.2734704, "t": 1797544893.2735205}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 17, "n_requested": 17, "dur": 4.482369422912598, "msg": "committed", "t": 1797544898.9544723}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_07/config", "seen": 1797544864.4413002, "ts": 1797544898.954429, "via": "reconfig", "t": 1797544898.9545798}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_18/config", "seen": 1797544878.2752266, "ts": 1797544898.954429, "via": "reconfig", "t": 1797544898.954606}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_19/config", "seen": 1797544893.2734704, "ts": 1797544898.954429, "via": "reconfig", "t": 1797544898.9546256}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_05/config", "ts": 1797544908.2739432, "t": 1797544908.2739646}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_01/config", "ts": 1797544923.2843542, "t": 1797544923.284374}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 19, "n_requested": 19, "dur": 4.306093215942383, "msg": "committed", "t": 1797544933.3079882}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_05/config", "seen": 1797544908.2739432, "ts": 1797544933.307938, "via": "reconfig", "t": 1797544933.3082354}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_01/config", "seen": 1797544923.2843542, "ts": 1797544933.307938, "via": "reconfig", "t": 1797544933.3082712}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_15/config", "ts": 1797544938.2872145, "t": 1797544938.2872334}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_17/config", "ts": 1797544953.2798998, "t": 1797544953.2799199}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 21, "n_requested": 21, "dur": 5.076970338821411, "msg": "committed", "t": 1797544968.3978183}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_15/config", "seen": 1797544938.2872145, "ts": 1797544968.397767, "via": "reconfig", "t": 1797544968.397963}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_17/config", "seen": 1797544953.2798998, "ts": 1797544968.397767, "via": "reconfig", "t": 1797544968.3980052}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_04/config", "ts": 1797544968.3982012, "t": 1797544968.398217}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_11/config", "ts": 1797544983.275999, "t": 1797544983.2760181}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_10/config", "ts": 1797544998.2837145, "t": 1797544998.2837327}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 24, "n_requested": 24, "dur": 4.307800054550171, "msg": "committed", "t": 1797545002.730091}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_04/config", "seen": 1797544968.3982012, "ts": 1797545002.7300305, "via": "reconfig", "t": 1797545002.730364}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_11/config", "seen": 1797544983.275999, "ts": 1797545002.7300305, "via": "reconfig", "t": 1797545002.7304058}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_10/config", "seen": 1797544998.2837145, "ts": 1797545002.7300305, "via": "reconfig", "t": 1797545002.7304425}
+{"ev": "seen", "path": "/lab/osq/s1_o1_autofim/new_03/config", "ts": 1797545012.6079006, "t": 1797545012.6079228}
+{"ev": "reconcile", "n_dirs": 76, "n_requested": 25, "dur": 0.0026395320892333984, "t": 1797545026.3297799}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 25, "n_requested": 25, "dur": 4.297010183334351, "msg": "committed", "t": 1797545037.0445344}
+{"ev": "covered", "path": "/lab/osq/s1_o1_autofim/new_03/config", "seen": 1797545012.6079006, "ts": 1797545037.04448, "via": "reconfig", "t": 1797545037.0446608}
+{"ev": "reconcile", "n_dirs": 76, "n_requested": 25, "dur": 0.004137754440307617, "t": 1797545326.364882}
+{"ev": "dropped", "n": 0, "t": 1797545363.634293}
+{"ev": "end", "restarts": 10, "commits": 10, "bridged": 362, "t": 1797545363.634529}

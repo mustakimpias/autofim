@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Reconfiguration window (A2): file operations every 0.2\,s in an already-monitored root while AutoFIM reconfigures the agent. Operations inside a restart window are largely missed by syscheck but recovered by the bridge.}
+\label{tab:x_a2}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{llrrrr}
+\toprule
+Op & When & N & Syscheck & Bridge (mgr) & Reported \\
+\midrule
+create & in restart window & 0 & 0/0 & 0/0 & 0/0 \\
+create & outside & 1739 & 0/1739 & 0/1739 & 0/1739 \\
+delete & in restart window & 0 & -- & 0/0 & 0/0 \\
+delete & outside & 869 & -- & 0/869 & 0/869 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,0 +1,14 @@
+﻿[03:56:51] wildcard300 ...
+    <frequency>300</frequency>
+    <directories>/etc,/usr/bin,/usr/sbin</directories>
+    <directories>/bin,/sbin,/boot</directories>
+    <!-- Files/directories to ignore -->
+    <directories realtime="yes">/lab/explicit</directories>
+    <directories realtime="yes" recursion_level="256">/lab/parent</directories>
+    <directories realtime="yes">/lab/wild/*/config</directories>
+wild300: done
+[04:07:33] wildcard300 exit=0
+[04:07:33] healthcheck ...
+ApplyResult(changed=True, restarted=True, rolled_back=False, old_hash='b557d5d7eb44b3664e1555f37060c2ae8808bdb740b4a4d7837327d81c51408d', new_hash='b52e7d75ffb6e1cc4e9b7e5fcc170f588fc10dbeff5f0ec78cfce863961b59a6', message='committed')
+[04:07:40] healthcheck exit=0
+WILD DONE

@@ -1,0 +1,52 @@
+{"ev": "reconcile", "n_dirs": 2, "n_requested": 0, "dur": 0.0028502941131591797, "t": 1797317301.5607853}
+{"ev": "apply", "changed": false, "restarted": false, "rolled_back": false, "n_entries": 0, "n_requested": 0, "dur": 0.0, "msg": "unchanged", "t": 1797317301.5607853}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00000\\config", "ts": 1797317304.6682677, "t": 1797317304.6682677}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00000\\bin", "ts": 1797317304.6682677, "t": 1797317304.6692712}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 2, "n_requested": 2, "dur": 1.024312973022461, "msg": "committed", "t": 1797317307.7373724}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00000\\config", "seen": 1797317304.6682677, "ts": 1797317307.7373724, "via": "reconfig", "t": 1797317307.7373724}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00000\\bin", "seen": 1797317304.6682677, "ts": 1797317307.7373724, "via": "reconfig", "t": 1797317307.7373724}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00001\\config", "ts": 1797317308.588406, "t": 1797317308.588406}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00001\\bin", "ts": 1797317308.588406, "t": 1797317308.5894933}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 4, "n_requested": 4, "dur": 1.0158116817474365, "msg": "committed", "t": 1797317311.6517313}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00001\\config", "seen": 1797317308.588406, "ts": 1797317311.6517313, "via": "reconfig", "t": 1797317311.6517313}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00001\\bin", "seen": 1797317308.588406, "ts": 1797317311.6517313, "via": "reconfig", "t": 1797317311.6517313}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00002\\config", "ts": 1797317318.473437, "t": 1797317318.473437}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00002\\bin", "ts": 1797317318.473437, "t": 1797317318.473437}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00003 with space\\config", "ts": 1797317319.4872534, "t": 1797317319.4872534}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00003 with space\\bin", "ts": 1797317319.4872534, "t": 1797317319.4882536}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 8, "n_requested": 8, "dur": 1.0148108005523682, "msg": "committed", "t": 1797317322.516254}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00002\\config", "seen": 1797317318.473437, "ts": 1797317322.516254, "via": "reconfig", "t": 1797317322.516254}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00002\\bin", "seen": 1797317318.473437, "ts": 1797317322.516254, "via": "reconfig", "t": 1797317322.516254}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00003 with space\\config", "seen": 1797317319.4872534, "ts": 1797317322.516254, "via": "reconfig", "t": 1797317322.516254}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00003 with space\\bin", "seen": 1797317319.4872534, "ts": 1797317322.516254, "via": "reconfig", "t": 1797317322.516254}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00004 with space\\config", "ts": 1797317325.3845272, "t": 1797317325.3845272}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00004 with space\\bin", "ts": 1797317325.3845272, "t": 1797317325.3845272}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00005\\config", "ts": 1797317326.3879566, "t": 1797317326.3879566}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00005\\bin", "ts": 1797317326.3879566, "t": 1797317326.3879566}
+{"ev": "gone", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00005\\bin", "t": 1797317327.409849}
+{"ev": "gone", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00005\\config", "t": 1797317327.409849}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 10, "n_requested": 10, "dur": 1.0158085823059082, "msg": "committed", "t": 1797317330.4612246}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00004 with space\\config", "seen": 1797317325.3845272, "ts": 1797317330.4612246, "via": "reconfig", "t": 1797317330.4612246}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00004 with space\\bin", "seen": 1797317325.3845272, "ts": 1797317330.4612246, "via": "reconfig", "t": 1797317330.4612246}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00006\\config", "ts": 1797317363.0712962, "t": 1797317363.0712962}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00006\\bin", "ts": 1797317363.0712962, "t": 1797317363.073813}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 12, "n_requested": 12, "dur": 1.013824701309204, "msg": "committed", "t": 1797317366.1308923}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00006\\config", "seen": 1797317363.0712962, "ts": 1797317366.1308923, "via": "reconfig", "t": 1797317366.1308923}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00006\\bin", "seen": 1797317363.0712962, "ts": 1797317366.1308923, "via": "reconfig", "t": 1797317366.1308923}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00007 with space\\config", "ts": 1797317368.822187, "t": 1797317368.822187}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00007 with space\\bin", "ts": 1797317368.822187, "t": 1797317368.822187}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 14, "n_requested": 14, "dur": 1.0188217163085938, "msg": "committed", "t": 1797317371.8571982}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00007 with space\\config", "seen": 1797317368.822187, "ts": 1797317371.8571982, "via": "reconfig", "t": 1797317371.8577046}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00007 with space\\bin", "seen": 1797317368.822187, "ts": 1797317371.8571982, "via": "reconfig", "t": 1797317371.8577046}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00008&R&D'x\\config", "ts": 1797317372.933661, "t": 1797317372.933661}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00008&R&D'x\\bin", "ts": 1797317372.933661, "t": 1797317372.9341671}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 16, "n_requested": 16, "dur": 1.0198895931243896, "msg": "committed", "t": 1797317375.9817386}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00008&R&D'x\\config", "seen": 1797317372.933661, "ts": 1797317375.9817386, "via": "reconfig", "t": 1797317375.9817386}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00008&R&D'x\\bin", "seen": 1797317372.933661, "ts": 1797317375.9817386, "via": "reconfig", "t": 1797317375.9817386}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\config", "ts": 1797317375.9827387, "t": 1797317375.9827387}
+{"ev": "seen", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\bin", "ts": 1797317375.9827387, "t": 1797317375.9827387}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 18, "n_requested": 18, "dur": 1.0178256034851074, "msg": "committed", "t": 1797317379.0334423}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\config", "seen": 1797317375.9827387, "ts": 1797317379.0334423, "via": "reconfig", "t": 1797317379.0334423}
+{"ev": "covered", "path": "C:\\Users\\HP\\AppData\\Local\\Temp\\autofim_lab\\churn\\event_n10_s21\\root\\tenants\\t00009_\u00fcn\u00efc\u00f8d\u00e9\\bin", "seen": 1797317375.9827387, "ts": 1797317379.0334423, "via": "reconfig", "t": 1797317379.0334423}
+{"ev": "dropped", "n": 0, "t": 1797317450.3494313}
+{"ev": "end", "restarts": 8, "commits": 8, "bridged": 45, "t": 1797317450.3494313}

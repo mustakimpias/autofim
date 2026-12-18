@@ -1,0 +1,12 @@
+\begin{table*}[t]\centering\footnotesize
+\caption{AutoFIM with osquery~5.24.1 as the monitor (O1, O2, O4; WSL2, Ubuntu~22.04; 2 seeds, 20 new matching directories per arm and seed, probed 0.05--330\,s after \texttt{mkdir}). Covered: directories from whose onset on every probe was reported in real time ($\leq$3\,s); for AutoFIM this strict onset also counts probes lost in later restart windows, so its verified coverage time (Sec.~\ref{sec:osq}, Fig.~\ref{fig:osq}) is shorter. 1st probe: file written 50\,ms after \texttt{mkdir}, before any monitor can cover it; \emph{reported} counts osquery or the AutoFIM bridge. Seed: files present in matching directories before the monitor started. Excess: probes in non-matching sibling \texttt{uploads} directories (lower is better).}
+\label{tab:osq}
+\begin{tabular}{lcccccccc}\toprule
+Configuration & Covered & Onset med. (s) & Onset max (s) & Probes & 1st probe (osq) & 1st probe (reported) & Seed & Excess \\\midrule
+osquery, \texttt{\%} pattern & 0/40 & -- & -- & 0/720 & 0/40 & 0/40 & 0/10 & 0/720 \\
+osquery, pattern + refresh 60\,s & 0/40 & -- & -- & 0/720 & 0/40 & 0/40 & 0/10 & 0/720 \\
+osquery, recursive parent & 40/40 & 0 & 1 & 719/720 & 39/40 & 39/40 & 0/10 & 685/720 \\
+AutoFIM (restart apply) & 40/40 & 45 & 330 & 391/720 & 0/40 & 40/40 & 0/10 & 0/720 \\
+AutoFIM (refresh apply, 15\,s) & 40/40 & 45 & 60 & 322/720 & 0/40 & 40/40 & 0/10 & 0/720 \\
+\bottomrule\end{tabular}
+\end{table*}

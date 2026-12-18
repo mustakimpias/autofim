@@ -1,0 +1,49 @@
+ns,mono,arm,cpu,rss_kib,io,bytes
+1797550521249130115,205385156854,journal,0.435299,21376,"rchar: 1864084
+wchar: 81307
+syscr: 358
+syscw: 570
+read_bytes: 0
+write_bytes: 860160
+cancelled_write_bytes: 0
+",23920
+1797550586438757388,270574784068,audit,0.6190479999999999,21504,"rchar: 2083249
+wchar: 56081
+syscr: 7998
+syscw: 394
+read_bytes: 0
+write_bytes: 598016
+cancelled_write_bytes: 0
+",16584
+1797550651653088721,335789115550,audit,0.692415,21504,"rchar: 2083756
+wchar: 56070
+syscr: 7951
+syscw: 394
+read_bytes: 0
+write_bytes: 602112
+cancelled_write_bytes: 0
+",16585
+1797550715790652267,399926678916,journal,0.420489,21504,"rchar: 1864036
+wchar: 80901
+syscr: 360
+syscw: 567
+read_bytes: 0
+write_bytes: 860160
+cancelled_write_bytes: 0
+",23811
+1797550780935880253,465071907062,journal,0.42675799999999997,21504,"rchar: 1864036
+wchar: 80909
+syscr: 362
+syscw: 567
+read_bytes: 0
+write_bytes: 860160
+cancelled_write_bytes: 0
+",23819
+1797550846102900107,530238926726,audit,0.709378,21632,"rchar: 2083255
+wchar: 56058
+syscr: 7950
+syscw: 394
+read_bytes: 0
+write_bytes: 598016
+cancelled_write_bytes: 0
+",16573

@@ -1,0 +1,5 @@
+Op,When,N,Syscheck,Bridge (mgr),Reported
+create,in restart window,267,132/267,264/267,267/267
+create,outside,1965,1869/1965,68/1965,1869/1965
+delete,in restart window,135,64/135,134/135,135/135
+delete,outside,981,885/981,34/981,885/981

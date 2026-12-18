@@ -1,0 +1,14 @@
+
+Wazuh agent_control. List of available agents:
+   ID: 000, Name: autofim-mgr (server), IP: 127.0.0.1, Active/Local
+   ID: 001, Name: autofim-agent, IP: any, Active
+   ID: 002, Name: autofim-agent5, IP: any, Active
+   ID: 003, Name: autofim-agent7, IP: any, Active
+   ID: 004, Name: autofim-agent6, IP: any, Active
+   ID: 005, Name: autofim-agent2, IP: any, Active
+   ID: 006, Name: autofim-agent8, IP: any, Active
+   ID: 007, Name: autofim-agent3, IP: any, Active
+   ID: 008, Name: autofim-agent4, IP: any, Active
+
+List of agentless devices:
+
