@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
 type: software
-title: "AutoFIM: scope synthesis and coverage-gap bridging for real-time file integrity monitoring (code and data)"
+title: 'AutoFIM: code and data for "Blind by configuration: Scope lag and reconfiguration windows in real-time file integrity monitoring"'
 version: 1.0.0
 doi: 10.5281/zenodo.25363817
 license: MIT

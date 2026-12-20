@@ -1,4 +1,6 @@
-# AutoFIM: closing scope lag and reconfiguration windows in real-time FIM
+# AutoFIM
+
+Code and data for the paper **Blind by configuration: Scope lag and reconfiguration windows in real-time file integrity monitoring**.
 
 Real-time file integrity monitoring (FIM) agents such as Wazuh's *syscheck* only watch the paths they are configured to watch. Directories that match a policy pattern but appear later stay unwatched until the next scheduled scan, files already inside them are baselined silently when a restart brings them into scope, and every scope change restarts the agent, which can lose changes made meanwhile.
 
