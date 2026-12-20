@@ -1,0 +1,15 @@
+40947af02cf7b0c36378a55062ea07c6  /var/ossec/etc/ossec.conf
+d05406bc696c68e8e0fa6004d6f32ae9  /etc/autofim/policy.json
+393a629a47d0fca9f122bbaa2ec9b1f7  /opt/autofim/autofim/__init__.py
+470ebc9c3d9621d3ace3882ed82730bd  /opt/autofim/autofim/__main__.py
+7ae255217f56f5efa0b90f5b28447412  /opt/autofim/autofim/agent.py
+aaba650d9defe28577dd48fdbff3d8a1  /opt/autofim/autofim/bridge.py
+c903af33eb318b4a79e99ce5201ae646  /opt/autofim/autofim/cli.py
+759633c56ebe520fdad5cae5e88a6ea4  /opt/autofim/autofim/confxml.py
+054a5a5cbba6408a83339d0de8207261  /opt/autofim/autofim/daemon.py
+e59ec12a94e0e30b73d85138833d462d  /opt/autofim/autofim/discovery.py
+870e8130c4401820c520fb499ad4a47e  /opt/autofim/autofim/paths.py
+d8739ba0bf8a44afd90082a41eed5087  /opt/autofim/autofim/policy.py
+f6c5b0bddb2d1d35ada1c27e21883830  /opt/autofim/autofim/roots.py
+deactivating
+active

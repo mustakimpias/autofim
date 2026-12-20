@@ -135,4 +135,28 @@ Lemmas, DP and certificate: no disagreement in analysis/exhaustive.py (50,440 ca
 - E8b (raw/e8b_minroots_final.json): root selection re-timed with the released code, same inputs and root counts: 10^6 paths 7.47 s (evaluated code in the same session: 7.78 s). Replaces 7.45 s; slope 1.24 (was 1.19).
 - 2026-12-18: the user chose manuscript_cose/ (the other agent's rewrite) as the main paper. Verified before adoption: R2 (4,212 operations) and R3 (1,344 operations, 3,081 linked records) rebuilt from raw captures with identical output; S1, J1, restart diagnostic, strict timestamp counts (186->185, 200->198, union 357/360; E14 union 357/360), run-boundary counts (97/170, 13/85) and enumeration (50,440) recomputed. No discrepancy in any result.
 
+### 2026-12-18: E15, maintained-list control for Q1 (entry written BEFORE any run)
+- Question (revision checklist item 6): how much of Q1's native loss comes from restarts and activation that a maintained list would share, and how much does the bridge add?
+- Design: `experiments/e2e_wazuh/list_control.py`, Testbed A, Wazuh 4.14.1. Q1 workload (20 directories 15 s apart, 18 probes each). Arms: list (path added at mkdir, no discovery, no bridge, same writer and restart policy) and autofim (service with the Q1 run 2 build). Order list, autofim, autofim, list. Scoring: `analysis/analyze_list_control.py`, the Q1 rules.
+- Primary outcome: probes with a native alert, and with any alert, out of 360 per run. All four runs are reported. A run is excluded only for a harness failure (recorded here), never for its result.
+- Predictions: native counts of list and autofim are similar (within about 20 of 360); the list has no other evidence, so its total is its native count; autofim with the bridge reports about 360.
+- Precondition: start only when the host is quiet, because the earlier X2 run was invalidated by contention. A short smoke test checks the harness first; its data is not used.
+- E15 smoke test 1 (12:50-12:59): **harness failure**, not used. The launch script's loop variable `$n` collided with its integer parameter `$N` (PowerShell ignores case), so the manager instance was never started, the agent could not become ready and the first apply rolled back. Fixed, and a connection check was added. Agent configuration, policy and code were restored (checksums equal). Data moved to `raw/list_control_smoke_failed1`.
+- E15 smoke test 2 (13:00-13:01): **harness failure**, not used. It stopped before any probe because `/lab/ctl/s1` was left from smoke test 1. Repeated with a new name prefix. Data in `raw/list_control_smoke_failed2`.
+- E15 smoke test 3 (13:03-13:17, 2 directories per arm): harness passed. Both arms activated, managed blocks were equal apart from names, state was restored. Its data (`raw/list_control_smoke`) is not used as a result. The design and predictions above are unchanged. Full run started next, order list, autofim, autofim, list.
+b80e886913564af3 *experiments/e2e_wazuh/list_control.py
+6ac78a5b1d4d2297 *experiments/e2e_wazuh/e2e_run.py
+6114aa4371f86e7b *analysis/analyze_list_control.py
+- E15 full run (2026-12-18 13:18-14:05): **completed, all four runs kept**. Host CPU mean 13 %, max 58 %. Agent configuration, policy and code restored (checksums equal). Script hashes unchanged from before the run. Summary: `datasets/processed/list_control_summary.txt`; raw data: `raw/list_control/`.
+
+  | Run | Arm | Native /360 | Any alert /360 | Native, 10 ms rule | Any, 10 ms rule | Median coverage (s) | Median window (s) |
+  |---|---|---|---|---|---|---|---|
+  | r1 | list | 191 | 191 | 190 | 190 | 26.1 | 8.3 |
+  | r2 | autofim | 192 | 360 | 192 | 358 | 26.6 | 8.3 |
+  | r3 | autofim | 194 | 360 | 194 | 360 | 26.3 | 8.3 |
+  | r4 | list | 206 | 206 | 206 | 206 | 23.9 | 7.3 |
+
+- Reading: predictions held. All 20 directories were covered in every run, with nine restarts each. No probe written before coverage and outside a restart had a native alert (list 0/134 and 0/133; autofim 0/133 and 0/134). The native counts of the two arms are similar, so the list shares AutoFIM's native losses, and the difference in the total comes from the journal.
+- Limits: two runs per arm, one host, no significance test. The last list run was higher (206) and had shorter windows; we did not isolate why. The list was told of each path at mkdir, which is the best case for provisioning. A list applied before the directory exists was not tested.
+
 _Entries about manuscript preparation, funding and authorship are omitted from this public copy. All experiment entries are included._

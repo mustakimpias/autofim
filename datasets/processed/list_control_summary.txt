@@ -1,0 +1,33 @@
+host CPU %: mean 13, max 58
+
+r1_list: native 191, bridge 0, either 191 of 360
+  covered 20/20, median 26.1 s, p95 41.5, max 43.2; 9 restarts, window median 8.3 s
+  before coverage, outside restart: native 0/134, either 0/134
+  before coverage, in restart: native 13/42, either 13/42
+  after coverage, outside restart: native 168/168, either 168/168
+  after coverage, in restart: native 10/16, either 10/16
+  native with the 10 ms rule: 190
+
+r2_autofim: native 192, bridge 196, either 360 of 360
+  covered 20/20, median 26.6 s, p95 42.3, max 42.7; 9 restarts, window median 8.3 s
+  before coverage, outside restart: native 0/133, either 133/133
+  before coverage, in restart: native 14/43, either 43/43
+  after coverage, outside restart: native 168/168, either 168/168
+  after coverage, in restart: native 10/16, either 16/16
+  native with the 10 ms rule: 192
+
+r3_autofim: native 194, bridge 195, either 360 of 360
+  covered 20/20, median 26.3 s, p95 41.1, max 42.7; 9 restarts, window median 8.3 s
+  before coverage, outside restart: native 0/134, either 134/134
+  before coverage, in restart: native 14/41, either 41/41
+  after coverage, outside restart: native 169/169, either 169/169
+  after coverage, in restart: native 11/16, either 16/16
+  native with the 10 ms rule: 194
+
+r4_list: native 206, bridge 0, either 206 of 360
+  covered 20/20, median 23.9 s, p95 39.7, max 40.1; 9 restarts, window median 7.3 s
+  before coverage, outside restart: native 0/133, either 0/133
+  before coverage, in restart: native 17/38, either 17/38
+  after coverage, outside restart: native 173/173, either 173/173
+  after coverage, in restart: native 16/16, either 16/16
+  native with the 10 ms rule: 206

@@ -1,0 +1,9 @@
+{"ev": "reconcile", "n_dirs": 1, "n_requested": 0, "dur": 0.000213623046875, "t": 1797621002.2132354}
+{"ev": "apply", "changed": false, "restarted": false, "rolled_back": false, "n_entries": 0, "n_requested": 0, "dur": 0.00016736984252929688, "msg": "unchanged", "t": 1797621002.21453}
+{"ev": "seen", "path": "/lab/ctl/t2/d_000/config", "ts": 1797621048.0716083, "t": 1797621048.0716274}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 1, "n_requested": 1, "dur": 7.1064770221710205, "msg": "committed", "t": 1797621057.2064881}
+{"ev": "covered", "path": "/lab/ctl/t2/d_000/config", "seen": 1797621048.0716083, "ts": 1797621057.2064645, "via": "reconfig", "t": 1797621057.2065716}
+{"ev": "seen", "path": "/lab/ctl/t2/d_001/config", "ts": 1797621063.0797336, "t": 1797621063.0797534}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 2, "n_requested": 2, "dur": 6.197745323181152, "msg": "committed", "t": 1797621093.427081}
+{"ev": "covered", "path": "/lab/ctl/t2/d_001/config", "seen": 1797621063.0797336, "ts": 1797621093.427056, "via": "reconfig", "t": 1797621093.4271781}
+{"ev": "reconcile", "n_dirs": 5, "n_requested": 2, "dur": 0.0004992485046386719, "t": 1797621302.2546701}

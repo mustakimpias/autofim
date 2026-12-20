@@ -1,0 +1,6 @@
+{"ev": "listed", "path": "/lab/ctl/t1/d_000/config", "t": 1797620630.8985784}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 1, "dur": 8.305870771408081, "msg": "committed", "t": 1797620641.2300172}
+{"ev": "covered", "path": "/lab/ctl/t1/d_000/config", "ts": 1797620641.2300172, "t": 1797620641.2305803}
+{"ev": "listed", "path": "/lab/ctl/t1/d_001/config", "t": 1797620645.8969474}
+{"ev": "apply", "changed": true, "restarted": true, "rolled_back": false, "n_entries": 2, "dur": 8.305368423461914, "msg": "committed", "t": 1797620679.5522082}
+{"ev": "covered", "path": "/lab/ctl/t1/d_001/config", "ts": 1797620679.5522082, "t": 1797620679.5527782}

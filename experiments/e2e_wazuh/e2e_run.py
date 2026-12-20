@@ -53,7 +53,7 @@ def write_file(path, text="x\n"):
         os.fsync(fh.fileno())
 
 
-def probe_phase(arms, n, spacing, out, phase):
+def probe_phase(arms, n, spacing, out, phase, on_mkdir=None):
     log = Log(os.path.join(out, f"{phase}_ops.csv"), ["phase", "arm", "trial", "op", "offset_s", "path", "t"])
     q = []
     t0 = time.time() + 2
@@ -72,6 +72,8 @@ def probe_phase(arms, n, spacing, out, phase):
             if op == "mkdir":
                 os.makedirs(d, exist_ok=True)
                 log.row(phase, arm, i, op, off, d, f"{time.time():.6f}")
+                if on_mkdir:
+                    on_mkdir(d)
             else:
                 p = os.path.join(d, f"p_{arm}_{i:03d}_{off:03d}.txt")
                 write_file(p, f"{arm} {i} {off}\n")
